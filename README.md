@@ -19,7 +19,7 @@ myst build --html          # static site in docs/_build/html
 
 - The chapter order and sidebar groups are the `toc` in [`docs/myst.yml`](docs/myst.yml).
 - Styling is [`docs/style.css`](docs/style.css). Figures are in `docs/figures/`.
-- [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds the book on every push to `main` and deploys it to GitHub Pages, adding a `noindex` robots tag to every page. It needs Pages switched on in the repository settings (Source: GitHub Actions).
+- [`.github/workflows/pages.yml`](.github/workflows/pages.yml) builds the book on every push to `main` and deploys it to GitHub Pages. It needs Pages switched on in the repository settings (Source: GitHub Actions).
 
 ### Writing conventions
 
