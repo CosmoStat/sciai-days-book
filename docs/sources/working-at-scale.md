@@ -20,6 +20,12 @@ carries the context, doubts and motivations that get lost when a request is comp
 into a one-line command. A meeting transcript is full of decisions and open questions;
 each can become a pull request or a report.
 
+```{figure} ../figures/talk-voice.svg
+:label: fig-voice
+:alt: Spoken words and a meeting become a transcript, which becomes two pull requests and a report
+A meeting transcript is a list of decisions and open questions; each can become a pull request or a report. From Cail Daley's talk, IAP, Dec 2026.
+```
+
 ## Have the model write everything down
 
 Plain Markdown notes in a folder under git, searchable with `grep`, let sessions with no
@@ -58,6 +64,12 @@ with a slow review gate in front of a pristine main branch. One answer: experime
 notice breakage fast, and make every change to a scientific quantity carry the plots that
 show its effect. Some changes still deserve a careful review; unblinding is never an
 agent's decision.
+
+```{figure} ../figures/talk-speed-of-main.svg
+:label: fig-speed-of-main
+:alt: Above, a slow chain from pull request to a pristine main branch; below, a fast loop: push, run on data, read plots, notice and fix
+From a slow review gate to the speed of main: push, run on the data, read the plots, notice and fix. From Cail Daley's talk, IAP, Dec 2026.
+```
 
 ## Persistent roles
 
