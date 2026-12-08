@@ -21,6 +21,7 @@ into a one-line command. A meeting transcript is full of decisions and open ques
 each can become a pull request or a report.
 
 ```{figure} ../figures/talk-voice.svg
+:width: 70%
 :label: fig-voice
 :alt: Spoken words and a meeting become a transcript, which becomes two pull requests and a report
 A meeting transcript is a list of decisions and open questions; each can become a pull request or a report. From Cail Daley's talk, IAP, Dec 2026.
@@ -66,6 +67,7 @@ show its effect. Some changes still deserve a careful review; unblinding is neve
 agent's decision.
 
 ```{figure} ../figures/talk-speed-of-main.svg
+:width: 70%
 :label: fig-speed-of-main
 :alt: Above, a slow chain from pull request to a pristine main branch; below, a fast loop: push, run on data, read plots, notice and fix
 From a slow review gate to the speed of main: push, run on the data, read the plots, notice and fix. From Cail Daley's talk, IAP, Dec 2026.
