@@ -34,8 +34,6 @@ jobs:
           node-version: 22
       - run: npm install -g mystmd@1.15.0
       - run: myst build --html
-      - name: Keep search engines out
-        run: find _build/html -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex, nofollow"/>|' {} +
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/_build/html
