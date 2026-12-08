@@ -8,7 +8,7 @@ short_title: Welcome
 
 Two days to find out, from your own hands-on experience, what AI coding agents can and
 cannot do for your research. No programming background beyond a little Python is needed,
-and no subscription: we provide access.
+and no subscription: if you have none, we provide access.
 
 :::{figure} figures/thread-02-solar-system.png
 :alt: Orbits of the eight planets integrated for 200 years, inner planets in an inset
@@ -35,7 +35,7 @@ Hello! Before we start, tell me which model you are, which program is running yo
 :::
 
 The prompts are starting points, not recipes. They are written to work in any coding
-agent (Claude Code, Codex, OpenCode, Pi, or another). Rewrite them in your own words, in
+agent (Claude Code, Codex, OpenCode, Pi, Copilot, or another). Rewrite them in your own words, in
 French if you prefer, and push them somewhere we did not anticipate.
 
 ## One project, all day
@@ -74,21 +74,66 @@ for yourself, from experience rather than headlines, whether and how to use thes
 what they do well, where they fail, what they cost, and what it takes to trust a result
 they produce.
 
+(before-you-arrive)=
 ## Before you arrive
 
-- A laptop you can install software on, and its charger.
-- If you already have a subscription to an AI coding tool (Claude, ChatGPT/Codex, GitHub
-  Copilot, or another), bring it. If you have none, that is fine: we give you access.
-- A terminal you are willing to open. You do not need to be a programmer.
+Please do these before Monday 22 February, so that the first morning goes to the work and
+not to downloads.
 
-:::{warning} TODO (organisers)
-- Timetable for both days (Cassini is booked 9:00–20:00), coffee and lunch, and where the
-  panel happens.
-- The pre-workshop email: what to install in advance, how participants without a
-  subscription get access (API credits through Pi or similar; models and budget not yet
-  settled), and a link to [Setup](day-1/02-setup.md).
-- This is a first draft that deliberately puts everything in; trim before 20 February.
-:::
+1. **Bring a laptop** you can install software on, and its charger. You need a terminal you
+   are willing to open; you do not need to be a programmer.
+2. **Install Python 3.11 or later** with these packages, which the Day 1 project uses:
+
+   ```bash
+   python3 -m pip install numpy matplotlib astropy pytest hypothesis
+   ```
+
+   Any way of installing them is fine (pip, conda, uv, your system's package manager), as
+   long as `python3 -c "import numpy, matplotlib, astropy, pytest, hypothesis"` runs
+   without an error.
+3. **Install one coding agent**, following [Setup](#setup-install). If you have
+   a subscription to Claude, ChatGPT or GitHub Copilot, install the matching tool (Claude
+   Code, Codex or the Copilot CLI) and log in once. If you have none, install Pi or Claude
+   Code: on the day, the organisers give you an Anthropic API key that the workshop pays
+   for, and [Setup](#setup-access) shows how to use it.
+4. **Install the Lightcone tools** for [chapter 9](day-1/09-lightcone.md): `git`, `jq`,
+   [`uv`](https://docs.astral.sh/uv/) 0.7 or later, and then
+   `uv tool install lightcone-cli==0.5.1`. Section 9.2 of that chapter gives the commands.
+
+## Timetable
+
+Everything happens in the **Cassini room**.
+
+**Day 1 · Monday 22 February**
+
+| Time | Session |
+|---|---|
+| 9:00 | Welcome |
+| 9:15–10:00 | [1. Setting the stage](day-1/01-setting-the-stage.md) |
+| 10:00–10:40 | [2. Setup](day-1/02-setup.md) |
+| 10:40–11:00 | Coffee |
+| 11:00–11:40 | [3. How it works, briefly](day-1/03-how-it-works.md) |
+| 11:40–12:30 | [4. Build a minimal harness](day-1/04-minimal-harness.md) (in pairs) |
+| 12:30–14:00 | Lunch |
+| 14:00–14:45 | [5. Context](day-1/05-context.md) |
+| 14:45–15:35 | [6. Verification](day-1/06-verification.md) |
+| 15:35–15:50 | Coffee |
+| 15:50–16:30 | [7. Skills, MCP and subagents](day-1/07-extending.md) |
+| 16:30–17:15 | [8. New physics](day-1/08-new-physics.md) (groups of two or three) |
+| 17:15–18:00 | [9. Lightcone](day-1/09-lightcone.md) (hands-on, led by Cail Daley) |
+
+**Day 2 · Tuesday 23 February**
+
+| Time | Session |
+|---|---|
+| 9:00–9:15 | Recap of Day 1 |
+| 9:15–10:15 | [Learning with AI](day-2/learning-with-ai.md), Michelle Awad (CentraleSupélec) |
+| 10:15–10:45 | Coffee |
+| 10:45–12:15 | [Panel](day-2/panel.md) |
+| 12:15–12:30 | Hackathon groups form |
+| 12:30–14:00 | Lunch |
+| 14:00–17:30 | [Hackathon](day-2/hackathon.md) (coffee around 15:45) |
+| 17:30–18:00 | Show-and-tell |
 
 ## Credit
 

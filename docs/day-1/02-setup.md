@@ -9,15 +9,11 @@ lecture *Working well with coding agents* (GDR CoPhy Tools, 1 December 2026; che
 him in late November 2026). The permissions advice in 2.5 adapts his "habit 7".
 :::
 
-The goal of this half hour: everyone has a coding agent running in a folder on their own
+The goal of these forty minutes: everyone has a coding agent running in a folder on their own
 laptop, and the Earth is going round the Sun. Organisers walk around; if you get stuck,
 put a hand up or ask your neighbour.
 
-:::{warning} TODO (organisers)
-Re-run every install command on this page on clean macOS, Linux and Windows machines the
-week before the workshop: tools change their install instructions often.
-:::
-
+(setup-access)=
 ## 2.1 Pick your path
 
 The workshop is **harness-agnostic**: use whatever you already have. A *harness* is the
@@ -29,20 +25,31 @@ useful.
 |---|---|
 | A Claude subscription (Pro, Max, Team) | Claude Code |
 | A ChatGPT subscription (Plus, Pro, Team) | Codex |
-| GitHub Copilot | Copilot's agent mode |
-| Nothing | The workshop's credits through Pi, or OpenCode with a free model |
+| GitHub Copilot | The Copilot CLI |
+| Nothing | The workshop's Anthropic API key, in Pi or Claude Code |
+| Curiosity about free models (toy code only) | OpenCode with a free model |
 
-:::{warning} TODO (organisers): access for participants without a subscription
-The plan is API credits for an open model, used through Pi. Which provider, which model,
-how keys are handed out, and the budget per person are not settled (estimates on
-6 October ranged from 5–10 € to about 25 € per person, depending on the model). Also
-open: whether Albert API, the French State's free inference service for public servants
-who can log in with ProConnect, accepts CEA staff.
-:::
+**If you have no subscription**, the organisers give you an Anthropic API key on the day;
+the workshop has API credit for it. An API key is a secret string that lets a program call
+the model directly and bills the workshop's account per token. Pi and Claude Code both
+accept one. Put it in your terminal's environment before you start the harness:
 
-:::{warning} TODO (organisers): install packages in advance
-While this book was written, downloads from the Python package index ran at about 40 kB/s on the lab network, and installing astropy took several minutes. Ask participants to install numpy, scipy, matplotlib, astropy, pytest and hypothesis before the workshop, or provide a local mirror.
-:::
+```bash
+export ANTHROPIC_API_KEY=...   # paste the key you were given
+```
+
+On Windows PowerShell the same line is `$env:ANTHROPIC_API_KEY = "..."`. The variable
+lasts as long as that terminal window; open a new window and you need to set it again.
+Treat the key like a password: do not commit it to git or paste it into a prompt.
+
+With the key, use **Claude Sonnet 5.5** (`claude-sonnet-5-5`) for the day's work: it is
+fast, strong at coding, and half the price of Opus. Switch to **Claude Opus 5.5**
+(`claude-opus-5-5`) when a problem needs harder reasoning, for example a review in
+[Verification](06-verification.md). The install tabs below show how to choose each.
+
+Everyone, whatever the path: Python 3.11 or later with `numpy`, `matplotlib`, `astropy`,
+`pytest` and `hypothesis` should already be installed, and so should the Lightcone tools
+for [chapter 9](09-lightcone.md) (see [Before you arrive](#before-you-arrive)).
 
 :::{danger} Free tiers and your data
 Some free tiers log prompts or use them for training. On a free model, work only on toy
@@ -50,7 +57,11 @@ code and public data. Never send unpublished data, referee reports or proposals 
 service whose retention policy you have not checked.
 :::
 
+(setup-install)=
 ## 2.2 Install
+
+Pick the tab for your harness. Each one installs the tool, checks that it runs, and says
+how to start it. You start it for real in 2.3, from inside your working folder.
 
 ::::{tab-set}
 :::{tab-item} Claude Code
@@ -58,8 +69,19 @@ service whose retention policy you have not checked.
 curl -fsSL https://claude.ai/install.sh | bash
 claude --version
 ```
-Start it with `claude` inside your working folder; the first run opens a browser to log
-in.
+On Windows PowerShell: `irm https://claude.ai/install.ps1 | iex`.
+
+**With a Claude subscription:** start it with `claude`; the first run opens a browser to
+log in.
+
+**With the workshop key:** set `ANTHROPIC_API_KEY` as in 2.1, then start it with
+
+```bash
+claude --model sonnet
+```
+
+If it asks whether to use the API key it found in your environment, answer yes. Inside a
+session, `/model opus` switches to Opus 5.5 and `/model sonnet` switches back.
 :::
 :::{tab-item} Codex
 ```bash
@@ -77,12 +99,44 @@ Start it with `opencode`, type `/models` and pick a model whose name ends in `-f
 account is needed. Free models are rate-limited, and not all of them handle tools well.
 :::
 :::{tab-item} Pi
-**TODO (organisers):** the install command for Pi, how participants receive their API key,
-and which model to select.
+[Pi](https://pi.dev) is a small, open-source coding agent that works with many model
+providers.
+
+```bash
+curl -fsSL https://pi.dev/install.sh | sh
+pi --version
+```
+On Windows PowerShell: `irm https://pi.dev/install.ps1 | iex`. If you already have
+Node.js 22.19 or later, `npm install -g --ignore-scripts @earendil-works/pi-coding-agent`
+does the same.
+
+Set `ANTHROPIC_API_KEY` as in 2.1, then start it with
+
+```bash
+pi --model anthropic/claude-sonnet-5-5
+```
+
+Inside a session, `/model` (or Ctrl+L) opens the model picker: choose
+`claude-opus-5-5` for harder reasoning. `pi --list-models anthropic` lists every
+Anthropic model your key can use.
 :::
 :::{tab-item} Copilot
-**TODO (organisers):** instructions for GitHub Copilot's agent mode, if anyone comes with
-only Copilot.
+The Copilot CLI is GitHub Copilot's coding agent for the terminal, included in Copilot
+subscriptions.
+
+```bash
+npm install -g @github/copilot
+copilot --version
+```
+This needs Node.js 22 or later. Without Node, use `brew install --cask copilot-cli`
+(macOS, Linux) or `winget install GitHub.Copilot` (Windows).
+
+Start it with `copilot`. If you are not logged in, type `/login` and follow the GitHub
+sign-in. `/model` chooses the model for the session; pick one of the strongest on the
+list.
+
+If you prefer to stay in VS Code, choose **Agent** in the Copilot Chat view's agent
+picker: the prompts in this book work there too.
 :::
 ::::
 

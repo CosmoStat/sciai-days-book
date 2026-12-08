@@ -14,12 +14,9 @@ three decks are under [Source talks](../sources/index.md).
 :::
 
 This chapter is a conversation more than a lecture: it finds out what the room already
-thinks and has tried, and sets up the rest of the day.
-
-:::{warning} TODO (organisers)
-Who leads this chapter, how long it runs, and whether the discussion happens at tables or
-as a whole room. The figures in 1.3 date from late 2026: re-check them the week before.
-:::
+thinks and has tried, and sets up the rest of the day. It runs for 45 minutes. Each
+discussion starts at your table, then comes back to the whole room, so that what one table
+found is heard by all of them.
 
 ## 1.1 What you have tried
 
@@ -87,18 +84,40 @@ more training data (much of it synthetic), more training compute, more computati
 moment of answering ("thinking" longer), and many agents working together. The largest
 results of 2026 were produced by swarms of agents running for days.
 
+```{figure} ../figures/talk-capability-trend.svg
+:label: fig-capability-trend
+:alt: Length of tasks AI agents complete with 50% reliability, by model release date, 2023 to 2026
+The length of task, measured in a human expert's time, that an agent completes half the time, for each model as it was released (log scale; bars are 95% intervals). The points follow a straight line: a doubling roughly every four months. The latest models reach the top of METR's task suite, so their upper limits are open. Data: [METR Time Horizons v1.1](https://metr.org/time-horizons/); the reference tasks are METR's. From Cail Daley's talks, Heraklion, Sept 2026, and IAP, Dec 2026.
+```
+
 **Yesterday's frontier is cheap today.** On the ARC-AGI-1 benchmark, a near-identical
 score (87.5% versus 87.0%) went from an estimated $4,560 per task in December 2024
 (o3-preview, high compute) to about $0.02 per task in July 2026 (DeepSeek-V4-Flash): a
 factor of roughly two hundred thousand in nineteen months. The cost of first demonstrating
 a capability and the cost of using it a year or two later are very different numbers.
 
-:::{warning} TODO (organisers)
-A one-paragraph snapshot of the frontier models and tools, written the week of the
-workshop, and our own figure of the capability trend (not reused from the source decks).
-A sentence on what the open models available through Pi can and cannot do compared with
-the frontier, once that model is chosen.
-:::
+**The frontier in December 2026.** Three companies set the pace: Anthropic (Claude Fable
+5.2, its most capable widely released model, with Opus 5.5, Sonnet 5.5 and Haiku 5.5 below
+it in price and strength), OpenAI (the GPT-6.2 models, Astra and Sol) and Google (Gemini
+4). Each works on contexts of hundreds of thousands to a million tokens, and each comes
+with its own coding agent, alongside open ones such as OpenCode and Pi that run any of
+them. Open-weight models, such as DeepSeek's V4 series, reach scores that were the
+frontier a year or two earlier at a small fraction of the price, as the ARC-AGI comparison
+shows.
+
+The last model METR measured, Claude Mythos Preview (April 2026), completes tasks that
+take a human expert about seventeen hours with 50% reliability, at the top of
+[](#fig-capability-trend), where METR's task suite stops being able to measure. Ask for 80%
+reliability and the same model's horizon drops to about three hours: "can sometimes do"
+and "does reliably" are different claims, and the gap between them is where your checking
+goes. At the scale of swarms, OpenAI's Navier–Stokes result used about 10,000 agents
+running concurrently for 88 hours and 130 billion output tokens (about $6.5 million for
+the output alone at retail prices), and in October 2026 OpenAI released 722 mathematics
+manuscripts, each from roughly three hours of model thinking. In everyday use, a frontier
+model in a coding agent reliably does the kind of work you do today: it builds, runs and
+tests a small scientific code from a plain-language description in minutes, and reports
+what it did. Whether what it reports is true is the subject of
+[Verification](06-verification.md).
 
 :::{tip} Try it (discussion)
 Predict before you look anything up: if the four-month doubling continued, how long a
@@ -115,6 +134,12 @@ More agent effort scales some kinds of scientific work almost directly: pipeline
 can check themselves, sweeps over systematics, simulations, re-running an analysis with a
 different choice, reading and summarising code. It does not create observing time,
 hardware or scientific consensus, and it does not decide what is worth doing.
+
+```{figure} ../figures/talk-scalable-work.svg
+:label: fig-scalable-work
+:alt: A small eddy labelled data-, instrument- and people-limited beside a large breaking wave labelled verifiable and compute-scalable
+Two kinds of work. On the right, the wave: work with a way to check itself (pipelines, mocks, systematics sweeps) grows with agent effort. On the left, the eddy: observing time, hardware and consensus turn at their own pace whatever you add. From Cail Daley's talk, IAP, Dec 2026.
+```
 
 A historical comparison, which some find useful and some provocative: astronomy has been
 reshaped by computing once already. Computing first changed which problems could be
