@@ -26,8 +26,10 @@ Skills is an open format, read by Claude Code, Codex, OpenCode, Gemini CLI, Copi
 others; skills live in the project (for example `.agents/skills/`, `.claude/skills/`) or
 in your home folder, and can be shared through a git repository.
 
-```text
-nbody-check/ ├── SKILL.md          ← name, description (always in context), short body (on demand) └── check.py          ← the deterministic part, as a script
+```{figure} ../figures/after-lavaux-skill.svg
+:label: fig-skill
+:alt: A skill folder whose name and description sit in the context every turn, while its body loads only on demand
+Anatomy of a skill. Only the name and description cost context on every turn; the body is read when a request matches, and the script does the deterministic part without being read at all. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026).
 ```
 
 Good skills are short and imperative, put deterministic steps in a script, and have a
@@ -82,6 +84,12 @@ HTTP. Useful servers exist for git and GitHub, documentation search, databases, 
 office suites. An MCP server's tool descriptions sit in the context like any other tool's,
 so install what you use, not everything you find.
 
+```{figure} ../figures/after-lavaux-mcp.svg
+:label: fig-mcp
+:alt: Three MCP clients connected to three MCP servers through one protocol
+One protocol between any agent and any tool: write a server once, and every MCP-capable harness can call it. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026).
+```
+
 Which to use when:
 
 | Need | Use | Example |
@@ -90,18 +98,56 @@ Which to use when:
 | Live access to data, a service, an application | An MCP server | an ephemeris service, a lab database |
 | A command-line tool already exists | Just let the agent run it | `git`, `pytest` (plus a skill on how) |
 
+### If you are ahead: write your own MCP server
+
 :::{tip} Try it
 ```text
-Write a minimal MCP server in Python (one file, using the official mcp package) with one tool: given a planet name and a date, return its heliocentric position and velocity in AU and AU/year from astropy's built-in ephemeris. Test it by hand first with the MCP inspector, then tell me the one command that registers it with the harness you are running in. Don't register it yet.
+Write a minimal MCP server in Python (one file, using the official mcp package) with one tool: given a planet name and a date, return its heliocentric position and velocity in AU and AU/year from astropy's built-in ephemeris. Test it by hand first with the MCP inspector (its --cli mode needs no browser), then tell me the one command that registers it with the harness you are running in. Don't register it yet.
 ```
 **Look at:** the tool's docstring: it is what the model reads to decide when to call it.
-Then register it, ask a question that needs it, and check two things: did the agent call
-the tool, and did it add anything to the tool's answer from memory?
+Then register it, start a fresh session, ask a question that needs it, and check two
+things: did the agent call the tool, and did it add anything to the tool's answer from
+memory?
+:::
+
+:::{note} What happened when we ran it
+:class: dropdown
+
+Claude Code (Sonnet 5.5) wrote `planet_mcp.py`, 50 lines with its dependencies declared at
+the top so that `uv run planet_mcp.py` installs them (`mcp` 2.3, astropy 8.0). It took about
+a minute and a half and 30 US cents. It tested the server with
+`npx @modelcontextprotocol/inspector --cli`, checked all eight planets against the
+project's own `nbody/ephemeris.py`, and fixed one thing it found: a date like `tomorrow`
+first came back as a bare "Error executing tool", so it made the error say the date must be
+ISO 8601. It chose the J2000 ecliptic frame to match the simulation, read dates as TDB, and
+put the ephemeris's valid date ranges in the docstring. The registration command it gave
+was `claude mcp add planets -- uv run /path/to/planet_mcp.py`.
+
+Registered, a fresh session was asked *"How far is Mars from the Sun on 22 February 2027,
+and how fast is it moving relative to the Sun, in km/s? Is it near perihelion or
+aphelion?"* It called `planet_state(mars, 2027-02-22)` once and answered 1.6655 AU and
+21.98 km/s, both correct from the tool's vectors. It added one thing from memory: Mars's
+perihelion and aphelion distances (1.381 and 1.666 AU), to say it was close to aphelion.
+It also worked out from the tool's radial velocity that aphelion comes about 11 days
+later, around 5 March, and said this was its own estimate. Both check out: the same
+ephemeris puts aphelion on 5 March 2027.
+:::
+
+:::{dropdown} Reference version
+[`planet_mcp.py`](../files/planet_mcp.py), as written in that run. Run it with
+`uv run planet_mcp.py`; register it with your harness's command, for example
+`claude mcp add planets -- uv run /full/path/to/planet_mcp.py`.
+
+```{literalinclude} ../files/planet_mcp.py
+:language: python
+```
 :::
 
 :::{warning} TODO (organisers)
-The MCP prompt above has not been run yet; run it in each harness and adjust. Decide
-whether MCP stays on Day 1 or becomes an "if you are ahead" block.
+Run the prompt in each harness and adjust; it has been run in Claude Code only. Decide
+whether MCP stays on Day 1 or becomes an "if you are ahead" block. **Proposed:** keep the
+explanation and the table above for everyone, and make writing a server the "If you are
+ahead" block, as laid out here.
 :::
 
 ## 7.3 Subagents: scoped work in a fresh context
@@ -112,6 +158,12 @@ conversation with you and integrates the results. Good uses: broad searches ("ev
 we compute the energy"), independent pieces of work in parallel, and **review** by a
 context that did not write the code. Bad uses: a subagent for a one-line edit, ten
 subagents when one would do, and trusting a summary you did not check.
+
+```{figure} ../figures/talk-delegation.svg
+:label: fig-delegation
+:alt: You talk to an agent, which sends a scoped brief to a sub-agent in a fresh context and gets back a summary or diff
+Delegation. The main session keeps the conversation with you; the sub-agent gets a brief, works in its own fresh context, and returns only a summary or a diff. From Cail Daley's talk, IAP, Dec 2026.
+```
 
 :::{tip} Try it
 ```text
@@ -141,6 +193,12 @@ them.
 - **Model choice**: a strong model for judgment (design, debugging, review), a small cheap
   one for chores (renames, boilerplate, bulk searching). A strong lead with cheap workers
   is a common pattern; it is not automatically cheaper.
+
+```{figure} ../figures/talk-workflow.svg
+:label: fig-workflow
+:alt: A task fans out to three candidates, which merge into a plan, then an implement and review loop until checks pass
+A workflow, generated for the task: fan out candidate approaches, plan from what they find, then loop implement and review until the checks pass. From Cail Daley's talks, Heraklion, Sept 2026, and IAP, Dec 2026.
+```
 
 :::{tip} Try it (discussion)
 Which of your own repeated procedures would make a good skill? Which tool or database in
