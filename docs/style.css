@@ -83,3 +83,12 @@ figure img {
 .myst-code pre {
   padding-right: 2.75rem !important;
 }
+
+/* Line drawings (SVG figures) are drawn for a light page; in the dark theme they are
+   inverted with their hues kept, so ink becomes light and washes become deep. */
+html.dark figure img[src$=".svg"] {
+  filter: invert(0.9) hue-rotate(180deg);
+}
+figure img[src$=".svg"] {
+  border-radius: 0;
+}

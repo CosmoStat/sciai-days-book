@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-label="Anatomy of a skill. A folder nbody-check holds SKILL.md and a script. The name and description in SKILL.md sit in the context on every turn; the body of instructions is loaded only when a request matches the description.">
+<defs>
+<style>
+.fill-ink{fill:#211C17} .stroke-ink{stroke:#211C17}
+.fill-muted{fill:#675D4F} .stroke-muted{stroke:#675D4F}
+.fill-accent{fill:#A8403A} .stroke-accent{stroke:#A8403A}
+.fill-teal{fill:#2F6F68} .stroke-teal{stroke:#2F6F68}
+.fill-cobalt{fill:#3D5BA0} .stroke-cobalt{stroke:#3D5BA0}
+.fill-ochre{fill:#B98A2E} .stroke-ochre{stroke:#B98A2E}
+.fill-rose{fill:#E3A9A3} .stroke-rose{stroke:#E3A9A3}
+.fill-sage{fill:#A9C4A6} .stroke-sage{stroke:#A9C4A6}
+.fill-sky{fill:#9FBEDB} .stroke-sky{stroke:#9FBEDB}
+.fill-butter{fill:#EBD38A} .stroke-butter{stroke:#EBD38A}
+.fill-lilac{fill:#C3B3DC} .stroke-lilac{stroke:#C3B3DC}
+.fill-rule{fill:#CFC3AD} .stroke-rule{stroke:#CFC3AD}
+.fill-panel{fill:#EFE6D6} .stroke-panel{stroke:#EFE6D6}
+.fill-ground{fill:#F6F0E4} .stroke-ground{stroke:#F6F0E4}
+.fill-mythos{fill:#85600F} .stroke-mythos{stroke:#85600F}
+.fill-none{fill:none}
+text{font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-weight:500;fill:#211C17}
+text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.glaze{filter:url(#house-glaze)} .wash{filter:url(#house-wash)}
+.wash-fine{filter:url(#house-wash-fine)} .pen{filter:url(#house-pen)}
+.pencil{filter:url(#house-pencil)}
+</style>
+<filter id="house-wash" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="110" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="4" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-wash-fine" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="1.6" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="2.5" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-glaze" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.7" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="1.4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="1.3" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-pen" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="house-pencil" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="17" result="p"/>
+<feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 0.2" result="pa"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2 1.95" result="ga"/>
+<feComposite in="d" in2="pa" operator="in" result="dp"/>
+<feComposite in="dp" in2="ga" operator="in"/>
+</filter>
+<marker id="arr-ink" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ink" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-muted" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-teal" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-cobalt" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-accent" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-accent" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-ochre" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ochre" stroke-width="1.8" stroke-linecap="round"/></marker>
+</defs>
+<text x="40" y="50" font-size="32" text-anchor="start" class="fill-cobalt" font-weight="600">1  A folder</text>
+<text x="70" y="110" font-size="30" text-anchor="start" class="fill-ink" style="font-family:Menlo,Consolas,monospace">nbody-check/</text>
+<text x="110" y="156" font-size="30" text-anchor="start" class="fill-teal" style="font-family:Menlo,Consolas,monospace">├ SKILL.md</text>
+<text x="110" y="202" font-size="30" text-anchor="start" class="fill-ink" style="font-family:Menlo,Consolas,monospace">└ check.py</text>
+<text x="70" y="270" font-size="28" text-anchor="start" class="fill-muted" >the script does the</text>
+<text x="70" y="304" font-size="28" text-anchor="start" class="fill-muted" >deterministic part</text>
+<rect x="470" y="60" width="520" height="120" rx="12" class="fill-sage glaze" opacity="0.45"/>
+<rect x="470" y="60" width="520" height="120" rx="12" class="fill-none stroke-teal pen" stroke-width="2.6"/>
+<text x="730.0" y="96" font-size="28" text-anchor="middle" class="fill-teal" font-weight="600">2  name + description</text>
+<text x="730.0" y="130" font-size="24" text-anchor="middle" class="fill-muted" >“Check the simulation: run the tests,</text>
+<text x="730.0" y="163" font-size="24" text-anchor="middle" class="fill-muted" >plot the energy error, report pass/fail.”</text>
+<rect x="470" y="220" width="520" height="110" rx="12" class="fill-panel glaze" opacity="0.45"/>
+<rect x="470" y="220" width="520" height="110" rx="12" class="fill-none stroke-muted pen" stroke-width="2.6" stroke-dasharray="10 7"/>
+<text x="730.0" y="268" font-size="28" text-anchor="middle" class="fill-muted" font-weight="600">3  body: the instructions</text>
+<text x="730.0" y="302" font-size="24" text-anchor="middle" class="fill-muted" >loaded only when the request matches</text>
+<path d="M 300 120 C 380 120 400 120 458 120" class="fill-none stroke-teal pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+<path d="M 300 120 C 380 140 400 275 458 275" class="fill-none stroke-muted pencil" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#arr-muted)"/>
+<text x="1080" y="50" font-size="32" text-anchor="start" class="fill-ink" font-weight="600">The context, every turn</text>
+<rect x="1080" y="80" width="380" height="60" rx="6" class="fill-panel glaze" opacity="0.45"/>
+<rect x="1080" y="80" width="380" height="60" rx="6" class="fill-none stroke-muted pen" stroke-width="2.6"/>
+<text x="1270.0" y="120" font-size="28" text-anchor="middle" class="fill-muted" >system prompt</text>
+<rect x="1080" y="150" width="380" height="60" rx="6" class="fill-panel glaze" opacity="0.45"/>
+<rect x="1080" y="150" width="380" height="60" rx="6" class="fill-none stroke-muted pen" stroke-width="2.6"/>
+<text x="1270.0" y="190" font-size="28" text-anchor="middle" class="fill-muted" >tools</text>
+<rect x="1080" y="220" width="380" height="60" rx="6" class="fill-sage glaze" opacity="0.45"/>
+<rect x="1080" y="220" width="380" height="60" rx="6" class="fill-none stroke-teal pen" stroke-width="2.6"/>
+<text x="1270.0" y="260" font-size="28" text-anchor="middle" class="fill-teal" >skill descriptions</text>
+<rect x="1080" y="290" width="380" height="120" rx="6" class="fill-sky glaze" opacity="0.45"/>
+<rect x="1080" y="290" width="380" height="120" rx="6" class="fill-none stroke-cobalt pen" stroke-width="2.6"/>
+<text x="1270.0" y="360" font-size="28" text-anchor="middle" class="fill-cobalt" >your conversation</text>
+<path d="M 1000 120 C 1040 120 1040 230 1072 230" class="fill-none stroke-teal pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-teal)"/>
+<path d="M 1000 275 C 1040 275 1040 350 1072 350" class="fill-none stroke-muted pencil" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="9 6" marker-end="url(#arr-muted)"/>
+<text x="1270" y="470" font-size="26" text-anchor="middle" class="fill-muted" >the body joins it only when needed</text>
+</svg>

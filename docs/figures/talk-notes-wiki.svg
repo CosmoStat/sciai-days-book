@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 740" role="img" aria-label="A nested tree of markdown files carries a mock-posterior cosmology-shift blinding design from Euclid x CMB cross-correlations into UNIONS cosmic shear, across ~6,200 research notes in git.">
+<defs>
+<style>
+.fill-ink{fill:#211C17} .stroke-ink{stroke:#211C17}
+.fill-muted{fill:#675D4F} .stroke-muted{stroke:#675D4F}
+.fill-accent{fill:#A8403A} .stroke-accent{stroke:#A8403A}
+.fill-teal{fill:#2F6F68} .stroke-teal{stroke:#2F6F68}
+.fill-cobalt{fill:#3D5BA0} .stroke-cobalt{stroke:#3D5BA0}
+.fill-ochre{fill:#B98A2E} .stroke-ochre{stroke:#B98A2E}
+.fill-rose{fill:#E3A9A3} .stroke-rose{stroke:#E3A9A3}
+.fill-sage{fill:#A9C4A6} .stroke-sage{stroke:#A9C4A6}
+.fill-sky{fill:#9FBEDB} .stroke-sky{stroke:#9FBEDB}
+.fill-butter{fill:#EBD38A} .stroke-butter{stroke:#EBD38A}
+.fill-lilac{fill:#C3B3DC} .stroke-lilac{stroke:#C3B3DC}
+.fill-rule{fill:#CFC3AD} .stroke-rule{stroke:#CFC3AD}
+.fill-panel{fill:#EFE6D6} .stroke-panel{stroke:#EFE6D6}
+.fill-ground{fill:#F6F0E4} .stroke-ground{stroke:#F6F0E4}
+.fill-mythos{fill:#85600F} .stroke-mythos{stroke:#85600F}
+.fill-none{fill:none}
+text{font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-weight:500;fill:#211C17}
+text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.glaze{filter:url(#house-glaze)} .wash{filter:url(#house-wash)}
+.wash-fine{filter:url(#house-wash-fine)} .pen{filter:url(#house-pen)}
+.pencil{filter:url(#house-pencil)}
+</style>
+<filter id="house-wash" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="110" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="4" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-wash-fine" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="1.6" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="2.5" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-glaze" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.7" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="1.4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="1.3" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-pen" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="house-pencil" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="17" result="p"/>
+<feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 0.2" result="pa"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2 1.95" result="ga"/>
+<feComposite in="d" in2="pa" operator="in" result="dp"/>
+<feComposite in="dp" in2="ga" operator="in"/>
+</filter>
+</defs>
+      <defs>
+        <marker id="wiki-arr" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+          <path d="M0 0 L8 4 L0 8" class="fill-none stroke-accent" stroke-width="2"></path>
+        </marker>
+        <marker id="wiki-down-teal" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+          <path d="M0 0 L7 4 L0 8" class="fill-none stroke-teal" stroke-width="1.8"></path>
+        </marker>
+        <marker id="wiki-down-cobalt" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+          <path d="M0 0 L7 4 L0 8" class="fill-none stroke-cobalt" stroke-width="1.8"></path>
+        </marker>
+      </defs>
+
+      
+      <text x="36" y="40" font-size="36" font-weight="600" class="fill-teal">Euclid × CMB cross-correlations</text>
+      <rect x="36" y="56" width="724" height="248" rx="12" class="fill-sage wash" opacity="0.28"></rect>
+      <rect x="36" y="56" width="724" height="248" rx="12" class="fill-none stroke-teal pencil" stroke-width="2"></rect>
+      <rect x="136" y="150" width="600" height="44" rx="8" class="fill-sage wash-fine" opacity="0.58"></rect>
+
+      <g class="fill-none stroke-muted pencil" stroke-width="2" stroke-linecap="round">
+        <path d="M74 108 V276 M74 132 H100 M74 276 H100"></path>
+        <path d="M118 144 V224 M118 172 H144 M118 224 H144"></path>
+      </g>
+      <text x="60" y="98" font-size="32" font-weight="600" class="mono fill-teal">cmbx/</text>
+      <text x="110" y="140" font-size="32" class="mono fill-ink">blinding/</text>
+      <text x="152" y="182" font-size="32" font-weight="600" class="mono fill-teal">paris-plan-blind.md</text>
+      <text x="152" y="232" font-size="32" class="mono fill-muted">covariance-blinding.md</text>
+      <text x="110" y="284" font-size="32" class="mono fill-muted">methodology/ · sims/</text>
+
+      <path d="M398 308 V336" class="fill-none stroke-teal pencil" stroke-width="2.6" marker-end="url(#wiki-down-teal)"></path>
+
+      <rect x="36" y="342" width="724" height="156" rx="12" class="fill-panel stroke-teal pen" stroke-width="2.2"></rect>
+      <text x="62" y="388" font-size="32" font-weight="600" class="mono fill-teal">paris-plan-blind.md</text>
+      <text x="62" y="434" font-size="33" class="fill-ink">~1σ (Ωc, As) shift from mock posterior;</text>
+      <text x="62" y="476" font-size="33" class="fill-muted">production theory keeps blinded χ² coherent.</text>
+
+      
+      <g class="fragment" data-fragment-index="0">
+        <rect x="86" y="524" width="1428" height="74" rx="12" class="fill-rose wash" opacity="0.34"></rect>
+        <rect x="86" y="524" width="1428" height="74" rx="12" class="fill-none stroke-accent pencil" stroke-width="2.2" stroke-dasharray="8 6"></rect>
+        <text x="800" y="572" text-anchor="middle" font-size="35" class="fill-accent">Prompt: “Set up the same mock-posterior blind we use in Euclid.”</text>
+      </g>
+
+      
+      <g class="fragment" data-fragment-index="1">
+        <text x="840" y="40" font-size="36" font-weight="600" class="fill-cobalt">UNIONS cosmic shear</text>
+        <rect x="840" y="56" width="724" height="248" rx="12" class="fill-sky wash" opacity="0.28"></rect>
+        <rect x="840" y="56" width="724" height="248" rx="12" class="fill-none stroke-cobalt pencil" stroke-width="2"></rect>
+        <rect x="940" y="150" width="600" height="44" rx="8" class="fill-sky wash-fine" opacity="0.58"></rect>
+
+        <g class="fill-none stroke-muted pencil" stroke-width="2" stroke-linecap="round">
+          <path d="M878 108 V276 M878 132 H904 M878 228 H904 M878 276 H904"></path>
+          <path d="M922 144 V172 H948"></path>
+        </g>
+        <text x="864" y="98" font-size="32" font-weight="600" class="mono fill-cobalt">unions/</text>
+        <text x="914" y="140" font-size="32" class="mono fill-ink">shear_tomographic/</text>
+        <text x="956" y="182" font-size="32" font-weight="600" class="mono fill-cobalt">blinding-strategy.md</text>
+        <text x="914" y="236" font-size="32" class="mono fill-muted">bmodes/</text>
+        <text x="914" y="284" font-size="32" class="mono fill-muted">covariances/</text>
+
+        <path d="M1202 308 V336" class="fill-none stroke-cobalt pencil" stroke-width="2.6" marker-end="url(#wiki-down-cobalt)"></path>
+
+        <rect x="840" y="342" width="724" height="156" rx="12" class="fill-panel stroke-cobalt pen" stroke-width="2.2"></rect>
+        <text x="866" y="388" font-size="32" font-weight="600" class="mono fill-cobalt">blinding-strategy.md</text>
+        <text x="866" y="434" font-size="31" font-weight="600" class="mono fill-accent">[[cmbx/blinding/paris-plan-blind]]</text>
+        <text x="866" y="476" font-size="33" class="fill-muted">sized from our mock posterior &amp; theory.</text>
+
+        <path d="M766 420 H832" class="fill-none stroke-accent pencil" stroke-width="3.2" stroke-dasharray="6 5" marker-end="url(#wiki-arr)"></path>
+      </g>
+
+      
+      <g class="fragment" data-fragment-index="2">
+        <rect x="140" y="624" width="1320" height="76" rx="12" class="fill-butter wash" opacity="0.32"></rect>
+        <rect x="140" y="624" width="1320" height="76" rx="12" class="fill-none stroke-rule pencil" stroke-width="2"></rect>
+        <text x="800" y="673" text-anchor="middle" font-size="34" font-weight="600" class="fill-ink">~6,200 markdown notes across research — plain files in git</text>
+      </g>
+    </svg>

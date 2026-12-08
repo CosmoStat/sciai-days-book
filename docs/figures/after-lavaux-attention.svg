@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" role="img" aria-label="Attention weights for the tokens Time, flies, fast. Each row is a token asking; each column a token answering. Cells above the diagonal are masked: a token only looks at itself and earlier tokens. Appending fast adds a new row and leaves the earlier rows unchanged.">
+<defs>
+<style>
+.fill-ink{fill:#211C17} .stroke-ink{stroke:#211C17}
+.fill-muted{fill:#675D4F} .stroke-muted{stroke:#675D4F}
+.fill-accent{fill:#A8403A} .stroke-accent{stroke:#A8403A}
+.fill-teal{fill:#2F6F68} .stroke-teal{stroke:#2F6F68}
+.fill-cobalt{fill:#3D5BA0} .stroke-cobalt{stroke:#3D5BA0}
+.fill-ochre{fill:#B98A2E} .stroke-ochre{stroke:#B98A2E}
+.fill-rose{fill:#E3A9A3} .stroke-rose{stroke:#E3A9A3}
+.fill-sage{fill:#A9C4A6} .stroke-sage{stroke:#A9C4A6}
+.fill-sky{fill:#9FBEDB} .stroke-sky{stroke:#9FBEDB}
+.fill-butter{fill:#EBD38A} .stroke-butter{stroke:#EBD38A}
+.fill-lilac{fill:#C3B3DC} .stroke-lilac{stroke:#C3B3DC}
+.fill-rule{fill:#CFC3AD} .stroke-rule{stroke:#CFC3AD}
+.fill-panel{fill:#EFE6D6} .stroke-panel{stroke:#EFE6D6}
+.fill-ground{fill:#F6F0E4} .stroke-ground{stroke:#F6F0E4}
+.fill-mythos{fill:#85600F} .stroke-mythos{stroke:#85600F}
+.fill-none{fill:none}
+text{font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-weight:500;fill:#211C17}
+text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.glaze{filter:url(#house-glaze)} .wash{filter:url(#house-wash)}
+.wash-fine{filter:url(#house-wash-fine)} .pen{filter:url(#house-pen)}
+.pencil{filter:url(#house-pencil)}
+</style>
+<filter id="house-wash" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="110" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="4" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-wash-fine" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="1.6" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="2.5" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-glaze" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.7" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="1.4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="1.3" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-pen" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="house-pencil" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="17" result="p"/>
+<feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 0.2" result="pa"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2 1.95" result="ga"/>
+<feComposite in="d" in2="pa" operator="in" result="dp"/>
+<feComposite in="dp" in2="ga" operator="in"/>
+</filter>
+<marker id="arr-ink" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ink" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-muted" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-teal" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-cobalt" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-accent" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-accent" stroke-width="1.8" stroke-linecap="round"/></marker><marker id="arr-ochre" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto"><path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-ochre" stroke-width="1.8" stroke-linecap="round"/></marker>
+</defs>
+<text x="585.0" y="60" font-size="30" text-anchor="middle" class="fill-muted" >answers (keys and values) from</text>
+<text x="395.0" y="108" font-size="34" text-anchor="middle" class="fill-cobalt" font-weight="600">Time</text>
+<text x="585.0" y="108" font-size="34" text-anchor="middle" class="fill-cobalt" font-weight="600">flies</text>
+<text x="775.0" y="108" font-size="34" text-anchor="middle" class="fill-cobalt" font-weight="600">fast</text>
+<text x="120" y="108" font-size="30" text-anchor="middle" class="fill-muted" >asks (query)</text>
+<text x="270" y="190.0" font-size="34" text-anchor="end" class="fill-teal" font-weight="600">Time</text>
+<rect x="308" y="130" width="174" height="96" rx="8" class="fill-sage glaze" opacity="0.75"/>
+<rect x="308" y="130" width="174" height="96" rx="8" class="fill-none stroke-teal pen" stroke-width="2.6"/>
+<text x="395.0" y="190" font-size="34" text-anchor="middle" class="fill-teal" >1.00</text>
+<rect x="498" y="130" width="174" height="96" rx="8" class="fill-rule glaze" opacity="0.35"/>
+<text x="585.0" y="188.0" font-size="28" text-anchor="middle" class="fill-muted" font-style="italic">masked</text>
+<rect x="688" y="130" width="174" height="96" rx="8" class="fill-rule glaze" opacity="0.35"/>
+<text x="775.0" y="188.0" font-size="28" text-anchor="middle" class="fill-muted" font-style="italic">masked</text>
+<text x="894" y="189.0" font-size="30" text-anchor="start" class="fill-muted" >unchanged</text>
+<text x="270" y="300.0" font-size="34" text-anchor="end" class="fill-teal" font-weight="600">flies</text>
+<rect x="308" y="240" width="174" height="96" rx="8" class="fill-sage glaze" opacity="0.45"/>
+<rect x="308" y="240" width="174" height="96" rx="8" class="fill-none stroke-teal pen" stroke-width="2.6"/>
+<text x="395.0" y="300" font-size="34" text-anchor="middle" class="fill-teal" >0.40</text>
+<rect x="498" y="240" width="174" height="96" rx="8" class="fill-sage glaze" opacity="0.55"/>
+<rect x="498" y="240" width="174" height="96" rx="8" class="fill-none stroke-teal pen" stroke-width="2.6"/>
+<text x="585.0" y="300" font-size="34" text-anchor="middle" class="fill-teal" >0.60</text>
+<rect x="688" y="240" width="174" height="96" rx="8" class="fill-rule glaze" opacity="0.35"/>
+<text x="775.0" y="298.0" font-size="28" text-anchor="middle" class="fill-muted" font-style="italic">masked</text>
+<text x="894" y="299.0" font-size="30" text-anchor="start" class="fill-muted" >unchanged</text>
+<text x="270" y="410.0" font-size="34" text-anchor="end" class="fill-accent" font-weight="600">fast</text>
+<rect x="308" y="350" width="174" height="96" rx="8" class="fill-rose glaze" opacity="0.35"/>
+<rect x="308" y="350" width="174" height="96" rx="8" class="fill-none stroke-accent pen" stroke-width="2.6"/>
+<text x="395.0" y="410" font-size="34" text-anchor="middle" class="fill-accent" >0.20</text>
+<rect x="498" y="350" width="174" height="96" rx="8" class="fill-rose glaze" opacity="0.4"/>
+<rect x="498" y="350" width="174" height="96" rx="8" class="fill-none stroke-accent pen" stroke-width="2.6"/>
+<text x="585.0" y="410" font-size="34" text-anchor="middle" class="fill-accent" >0.30</text>
+<rect x="688" y="350" width="174" height="96" rx="8" class="fill-rose glaze" opacity="0.5"/>
+<rect x="688" y="350" width="174" height="96" rx="8" class="fill-none stroke-accent pen" stroke-width="2.6"/>
+<text x="775.0" y="410" font-size="34" text-anchor="middle" class="fill-accent" >0.50</text>
+<text x="894" y="409.0" font-size="30" text-anchor="start" class="fill-accent" >new row</text>
+<text x="585.0" y="504" font-size="30" text-anchor="middle" class="fill-ink" >Each row sums to 1. Appending “fast” adds a row; no earlier row changes.</text>
+</svg>

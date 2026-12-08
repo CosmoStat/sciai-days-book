@@ -36,7 +36,8 @@ myst build --html          # static site in docs/_build/html
 
 - Open decisions and missing content are `:::{warning} TODO (organisers)` boxes, visible on the page. Search for `TODO (organisers)` to find them all.
 - `:::{note} What happened when we ran it` boxes (collapsed, `:class: dropdown`) record what came back when the prompt was run while writing the book; `reference/solar-system/` is the project those runs produced.
-- Chapters drawing on the source talks credit them in a `:::{seealso} Sources and credit` box at the top. Rework the source decks in our own words and draw our own figures; don't copy slides.
+- Chapters drawing on the source talks credit them in a `:::{seealso} Sources and credit` box at the top. Reused or redrawn slides and figures carry a credit to their author in the caption.
+- Line drawings are SVG on a transparent ground, drawn for a light page; `style.css` inverts them (hues kept) in the dark theme. `scripts/deck_svg.py` turns a schematic from Cail Daley's house-style decks into such an SVG, `scripts/lavaux_figures.py` draws the diagrams redrawn after Guilhem Lavaux's lecture, and `scripts/metr_figure.py` draws the capability trend from METR's data (`uv run scripts/<name>.py`).
 
 ## Planning
 

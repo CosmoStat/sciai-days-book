@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Spoken voice waves carry intent; a meeting with decisions A and B and open question C becomes meeting.vtt, which branches into pull requests A and B and report C.">
+<defs>
+<style>
+.fill-ink{fill:#211C17} .stroke-ink{stroke:#211C17}
+.fill-muted{fill:#675D4F} .stroke-muted{stroke:#675D4F}
+.fill-accent{fill:#A8403A} .stroke-accent{stroke:#A8403A}
+.fill-teal{fill:#2F6F68} .stroke-teal{stroke:#2F6F68}
+.fill-cobalt{fill:#3D5BA0} .stroke-cobalt{stroke:#3D5BA0}
+.fill-ochre{fill:#B98A2E} .stroke-ochre{stroke:#B98A2E}
+.fill-rose{fill:#E3A9A3} .stroke-rose{stroke:#E3A9A3}
+.fill-sage{fill:#A9C4A6} .stroke-sage{stroke:#A9C4A6}
+.fill-sky{fill:#9FBEDB} .stroke-sky{stroke:#9FBEDB}
+.fill-butter{fill:#EBD38A} .stroke-butter{stroke:#EBD38A}
+.fill-lilac{fill:#C3B3DC} .stroke-lilac{stroke:#C3B3DC}
+.fill-rule{fill:#CFC3AD} .stroke-rule{stroke:#CFC3AD}
+.fill-panel{fill:#EFE6D6} .stroke-panel{stroke:#EFE6D6}
+.fill-ground{fill:#F6F0E4} .stroke-ground{stroke:#F6F0E4}
+.fill-mythos{fill:#85600F} .stroke-mythos{stroke:#85600F}
+.fill-none{fill:none}
+text{font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-weight:500;fill:#211C17}
+text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.glaze{filter:url(#house-glaze)} .wash{filter:url(#house-wash)}
+.wash-fine{filter:url(#house-wash-fine)} .pen{filter:url(#house-pen)}
+.pencil{filter:url(#house-pencil)}
+</style>
+<filter id="house-wash" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="110" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="4" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-wash-fine" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="1.6" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="2.5" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-glaze" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.7" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="1.4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="1.3" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-pen" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="house-pencil" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="17" result="p"/>
+<feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 0.2" result="pa"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2 1.95" result="ga"/>
+<feComposite in="d" in2="pa" operator="in" result="dp"/>
+<feComposite in="dp" in2="ga" operator="in"/>
+</filter>
+</defs>
+      <defs>
+        <marker id="talk-arr-mu" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-muted" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-te" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-teal" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-co" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-cobalt" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+        <marker id="talk-arr-ac" viewBox="0 0 12 10" refX="10" refY="5" markerWidth="9" markerHeight="8" orient="auto">
+          <path d="M1 1 Q6 3.5 11 5 Q6 6.5 1 9" class="fill-none stroke-accent" stroke-width="1.8" stroke-linecap="round"></path>
+        </marker>
+      </defs>
+
+      
+      <g class="fragment" data-fragment-index="1">
+        <ellipse cx="480" cy="70" rx="340" ry="48" class="fill-rose wash" opacity="0.32"></ellipse>
+        <path d="M160 72 Q200 32 240 72 T320 72 Q355 24 390 72 T470 72 Q510 18 550 72 T630 72 Q670 36 710 72 T790 72" class="fill-none stroke-accent pen" stroke-width="3.2" stroke-linecap="round"></path>
+        <path d="M190 74 Q230 96 270 74 T350 74 Q395 104 440 74 T520 74 Q565 100 610 74 T760 74" class="fill-none stroke-muted pencil" stroke-width="2" opacity="0.65"></path>
+        <text x="480" y="136" text-anchor="middle" font-size="32" class="fill-accent">voice carries context, doubts &amp; intent</text>
+      </g>
+
+      
+      <g class="fragment" data-fragment-index="2">
+        
+        <ellipse cx="255" cy="285" rx="168" ry="86" class="fill-sage wash" opacity="0.45"></ellipse>
+        <ellipse cx="255" cy="296" rx="146" ry="56" class="fill-none stroke-teal pen" stroke-width="2.8"></ellipse>
+        <g class="fill-ground stroke-teal pen" stroke-width="2.8" stroke-linecap="round">
+          <circle cx="136" cy="218" r="22"></circle>
+          <path d="M98 272 Q98 242 136 242 Q174 242 174 272"></path>
+          <circle cx="255" cy="190" r="22"></circle>
+          <path d="M217 244 Q217 214 255 214 Q293 214 293 244"></path>
+          <circle cx="374" cy="218" r="22"></circle>
+          <path d="M336 272 Q336 242 374 242 Q412 242 412 272"></path>
+        </g>
+        
+        <path d="M196 290 H314 M220 308 H290" class="fill-none stroke-teal pencil" stroke-width="2.4" opacity="0.6"></path>
+
+        
+        <g>
+          <rect x="482" y="176" width="320" height="52" rx="12" class="fill-sage glaze" opacity="0.42"></rect>
+          <text x="504" y="213" font-size="34" font-weight="600" class="fill-teal">Decision A</text>
+
+          <rect x="482" y="242" width="320" height="52" rx="12" class="fill-sky glaze" opacity="0.42"></rect>
+          <text x="504" y="279" font-size="34" font-weight="600" class="fill-cobalt">Decision B</text>
+
+          <rect x="482" y="308" width="320" height="52" rx="12" class="fill-rose glaze" opacity="0.42"></rect>
+          <text x="504" y="345" font-size="34" font-weight="600" class="fill-accent">Open question C</text>
+        </g>
+
+        
+        <path d="M472 362 V418" class="fill-none stroke-muted pencil" stroke-width="2.8" marker-end="url(#talk-arr-mu)"></path>
+
+        
+        <path d="M300 430 H604 L644 470 V548 H300 Z" class="fill-butter glaze" opacity="0.52"></path>
+        <path d="M300 430 H604 L644 470 V548 H300 Z M604 430 V470 H644" class="fill-none stroke-ink pen" stroke-width="2.6" stroke-linejoin="round"></path>
+        <text x="466" y="502" text-anchor="middle" font-size="34" font-weight="600" class="mono fill-ink">meeting.vtt</text>
+
+        
+        <path d="M472 554 C472 598 180 582 180 628" class="fill-none stroke-teal pencil" stroke-width="2.8" marker-end="url(#talk-arr-te)"></path>
+        <path d="M472 554 V628" class="fill-none stroke-cobalt pencil" stroke-width="2.8" marker-end="url(#talk-arr-co)"></path>
+        <path d="M472 554 C472 598 764 582 764 628" class="fill-none stroke-accent pencil" stroke-width="2.8" marker-end="url(#talk-arr-ac)"></path>
+
+        
+        <rect x="52" y="638" width="256" height="64" rx="14" class="fill-sage glaze" opacity="0.52"></rect>
+        <rect x="52" y="638" width="256" height="64" rx="14" class="fill-none stroke-teal pen" stroke-width="2.4"></rect>
+        <text x="180" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-teal">Pull request A</text>
+
+        <rect x="344" y="638" width="256" height="64" rx="14" class="fill-sky glaze" opacity="0.52"></rect>
+        <rect x="344" y="638" width="256" height="64" rx="14" class="fill-none stroke-cobalt pen" stroke-width="2.4"></rect>
+        <text x="472" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-cobalt">Pull request B</text>
+
+        <rect x="636" y="638" width="256" height="64" rx="14" class="fill-rose glaze" opacity="0.52"></rect>
+        <rect x="636" y="638" width="256" height="64" rx="14" class="fill-none stroke-accent pen" stroke-width="2.4"></rect>
+        <text x="764" y="681" text-anchor="middle" font-size="34" font-weight="600" class="fill-accent">Report C</text>
+      </g>
+    </svg>

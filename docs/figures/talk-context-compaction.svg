@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" role="img" aria-label="A session context fills with system prompt, tool definitions, AGENTS.md, user messages, model replies, tool results and read files. Compaction compresses earlier history into a lossy summary in a fresh context.">
+<defs>
+<style>
+.fill-ink{fill:#211C17} .stroke-ink{stroke:#211C17}
+.fill-muted{fill:#675D4F} .stroke-muted{stroke:#675D4F}
+.fill-accent{fill:#A8403A} .stroke-accent{stroke:#A8403A}
+.fill-teal{fill:#2F6F68} .stroke-teal{stroke:#2F6F68}
+.fill-cobalt{fill:#3D5BA0} .stroke-cobalt{stroke:#3D5BA0}
+.fill-ochre{fill:#B98A2E} .stroke-ochre{stroke:#B98A2E}
+.fill-rose{fill:#E3A9A3} .stroke-rose{stroke:#E3A9A3}
+.fill-sage{fill:#A9C4A6} .stroke-sage{stroke:#A9C4A6}
+.fill-sky{fill:#9FBEDB} .stroke-sky{stroke:#9FBEDB}
+.fill-butter{fill:#EBD38A} .stroke-butter{stroke:#EBD38A}
+.fill-lilac{fill:#C3B3DC} .stroke-lilac{stroke:#C3B3DC}
+.fill-rule{fill:#CFC3AD} .stroke-rule{stroke:#CFC3AD}
+.fill-panel{fill:#EFE6D6} .stroke-panel{stroke:#EFE6D6}
+.fill-ground{fill:#F6F0E4} .stroke-ground{stroke:#F6F0E4}
+.fill-mythos{fill:#85600F} .stroke-mythos{stroke:#85600F}
+.fill-none{fill:none}
+text{font-family:'EB Garamond',Georgia,'Times New Roman',serif;font-weight:500;fill:#211C17}
+text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
+.glaze{filter:url(#house-glaze)} .wash{filter:url(#house-wash)}
+.wash-fine{filter:url(#house-wash-fine)} .pen{filter:url(#house-pen)}
+.pencil{filter:url(#house-pencil)}
+</style>
+<filter id="house-wash" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="110" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="3" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="4" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-wash-fine" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="36" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="1.6" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="2" result="er"/>
+<feGaussianBlur in="er" stdDeviation="2.5" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.024" numOctaves="3" seed="5" result="pool"/>
+<feColorMatrix in="pool" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.4 0 0 0 -0.75" result="poolA"/>
+<feComposite in="soft" in2="poolA" operator="in" result="pooled"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 1.25" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="pooled"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-glaze" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="11" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feGaussianBlur in="d" stdDeviation="0.7" result="soft"/>
+<feMorphology in="soft" operator="erode" radius="1.4" result="er"/>
+<feGaussianBlur in="er" stdDeviation="1.3" result="erb"/>
+<feComposite in="soft" in2="erb" operator="out" result="edge"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.45 1.12" result="ga"/>
+<feComposite in="soft" in2="ga" operator="in" result="grain"/>
+<feMerge><feMergeNode in="grain"/><feMergeNode in="edge"/></feMerge>
+</filter>
+<filter id="house-pen" x="-5%" y="-5%" width="110%" height="110%">
+<feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" seed="2" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<filter id="house-pencil" filterUnits="userSpaceOnUse" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="9" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="17" result="p"/>
+<feColorMatrix in="p" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1.3 0.2" result="pa"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2 1.95" result="ga"/>
+<feComposite in="d" in2="pa" operator="in" result="dp"/>
+<feComposite in="dp" in2="ga" operator="in"/>
+</filter>
+</defs>
+      <defs>
+        <marker id="ctx-arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto">
+          <path d="M0 0 L8 4 L0 8" class="fill-none stroke-muted" stroke-width="2"></path>
+        </marker>
+      </defs>
+      <text x="40" y="52" font-size="40" class="fill-ink">Session context <tspan class="fill-muted">(typical ceiling: 1M tokens)</tspan></text>
+      <rect x="40" y="88" width="1520" height="140" rx="6" class="fill-none stroke-rule" stroke-width="3"></rect>
+
+      <rect x="40" y="88" width="210" height="140" class="fill-teal" fill-opacity="0.14"></rect>
+      <rect x="40" y="88" width="210" height="140" class="fill-none stroke-teal" stroke-width="2"></rect>
+      <text x="145" y="168" font-size="34" text-anchor="middle" class="fill-ink">System</text>
+
+      <rect x="250" y="88" width="210" height="140" class="fill-teal" fill-opacity="0.14"></rect>
+      <rect x="250" y="88" width="210" height="140" class="fill-none stroke-teal" stroke-width="2"></rect>
+      <text x="355" y="168" font-size="34" text-anchor="middle" class="fill-ink">Tools</text>
+
+      <rect x="460" y="88" width="240" height="140" class="fill-ochre" fill-opacity="0.16"></rect>
+      <rect x="460" y="88" width="240" height="140" class="fill-none stroke-ochre" stroke-width="2"></rect>
+      <text x="580" y="168" font-size="34" text-anchor="middle" class="fill-ink">AGENTS.md</text>
+
+      <rect x="700" y="88" width="135" height="140" class="fill-cobalt" fill-opacity="0.14"></rect>
+      <rect x="700" y="88" width="135" height="140" class="fill-none stroke-cobalt" stroke-width="2"></rect>
+      <text x="767" y="168" font-size="34" text-anchor="middle" class="fill-ink">User</text>
+
+      <rect x="835" y="88" width="175" height="140" class="fill-accent" fill-opacity="0.14"></rect>
+      <rect x="835" y="88" width="175" height="140" class="fill-none stroke-accent" stroke-width="2"></rect>
+      <text x="922" y="168" font-size="34" text-anchor="middle" class="fill-ink">Model</text>
+
+      <rect x="1010" y="88" width="210" height="140" class="fill-panel"></rect>
+      <rect x="1010" y="88" width="210" height="140" class="fill-none stroke-muted" stroke-width="2"></rect>
+      <text x="1115" y="168" font-size="34" text-anchor="middle" class="fill-ink">Tool output</text>
+
+      <g class="fragment" data-fragment-index="0">
+        <rect x="1220" y="88" width="230" height="140" class="fill-panel"></rect>
+        <rect x="1220" y="88" width="230" height="140" class="fill-none stroke-muted" stroke-width="2"></rect>
+        <text x="1335" y="168" font-size="34" text-anchor="middle" class="fill-ink">Read files</text>
+        
+      </g>
+
+      <g class="fragment" data-fragment-index="1">
+        <path d="M700 248 V278 H1450 V248 M1075 278 V318" class="fill-none stroke-muted" stroke-width="3"></path>
+        <text x="1075" y="366" font-size="38" text-anchor="middle" class="fill-accent">lossy compaction()</text>
+        <path d="M1075 390 V436 H900 V506" class="fill-none stroke-muted" stroke-width="3" marker-end="url(#ctx-arrow)"></path>
+        <text x="40" y="484" font-size="40" class="fill-ink">Fresh context</text>
+        <rect x="40" y="520" width="1520" height="140" rx="6" class="fill-none stroke-rule" stroke-width="3"></rect>
+
+        <rect x="40" y="520" width="210" height="140" class="fill-teal" fill-opacity="0.14"></rect>
+        <rect x="40" y="520" width="210" height="140" class="fill-none stroke-teal" stroke-width="2"></rect>
+        <text x="145" y="600" font-size="34" text-anchor="middle" class="fill-ink">System</text>
+
+        <rect x="250" y="520" width="210" height="140" class="fill-teal" fill-opacity="0.14"></rect>
+        <rect x="250" y="520" width="210" height="140" class="fill-none stroke-teal" stroke-width="2"></rect>
+        <text x="355" y="600" font-size="34" text-anchor="middle" class="fill-ink">Tools</text>
+
+        <rect x="460" y="520" width="240" height="140" class="fill-ochre" fill-opacity="0.16"></rect>
+        <rect x="460" y="520" width="240" height="140" class="fill-none stroke-ochre" stroke-width="2"></rect>
+        <text x="580" y="600" font-size="34" text-anchor="middle" class="fill-ink">AGENTS.md</text>
+
+        <rect x="700" y="520" width="380" height="140" class="fill-ochre" fill-opacity="0.16"></rect>
+        <rect x="700" y="520" width="380" height="140" class="fill-none stroke-ochre" stroke-width="2"></rect>
+        <text x="890" y="600" font-size="34" text-anchor="middle" class="fill-ink">Compacted summary</text>
+
+        <text x="1120" y="600" font-size="34" class="fill-muted">→ write decisions to disk</text>
+      </g>
+    </svg>

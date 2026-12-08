@@ -2,7 +2,7 @@
 title: Acknowledgements
 ---
 
-This material is built on the work of others, reworked in our own words.
+This material is built on the work of others, credited where it is used.
 
 **Guilhem Lavaux** (Institut d'Astrophysique de Paris, CNRS & Sorbonne Université) for his
 lecture *Working well with coding agents: habits, Skills and MCP* (GDR CoPhy Tools, IAP,
@@ -21,16 +21,13 @@ agentic unit tests developed with him.
 **François Lanusse** and **Calum Murray**, co-authors with Cail Daley of the CosmoStat
 *Agent Loops* tutorial.
 
-**Jennifer**, a former organiser, whose Day 1 notebooks for an earlier version of this
-workshop may be reused with acknowledgement.
-
 The GDR CoPhy Tools organisers (Guilhem Lavaux, Simon Prunet, Yann Rasera) for the workshop
 where the source talks were given.
 
-The figures in this book are our own, from runs of the solar system project made while
-writing it. None reuses a figure from the source decks.
+The Département d'Astrophysique (DAp) of CEA Paris-Saclay, which hosts the workshop.
 
-:::{warning} TODO (organisers)
-Jennifer's full name and whether her material is used at all; the funders and the DAp
-support to thank; the solar-system organiser's bachelor-thesis credit, if they want it.
-:::
+The solar-system figures come from runs of the project made while writing this book. The
+drawings come from Cail Daley's two talks, and the diagrams of chapters 3, 6 and 7 are
+redrawn after Guilhem Lavaux's lecture (and, where his slides say so, after Guillaume
+Tcherniatinsky); each caption says which. The capability trend in chapter 1 plots METR's
+published Time Horizons results.

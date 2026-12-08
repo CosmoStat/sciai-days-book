@@ -20,9 +20,13 @@ prompt caching); eleven good habits and when not to use an agent; unit tests as 
 agent's feedback loop; Agent Skills; MCP; and his own workflow, with tutorials on free
 services (Albert API, OpenCode with free models, OpenRouter, ollama).
 
-- Slides (PDF): [Agents_habits.pdf](https://indico.aquila-consortium.org/event/2/contributions/135/attachments/2/2/Agents_habits.pdf), on the workshop's page
+- Slides (PDF): [Agents_habits.pdf](https://indico.aquila-consortium.org/event/2/contributions/135/attachments/2/2/Agents_habits.pdf) on the workshop's Indico page, or [a copy here](../files/Agents_habits.pdf)
 - Tutorials: [s.guilhem-lavaux.eu/cophy-tools-tuto-2026](https://s.guilhem-lavaux.eu/cophy-tools-tuto-2026)
 - Workshop programme: [indico.aquila-consortium.org/event/2](https://indico.aquila-consortium.org/event/2/)
+
+:::{iframe} ../files/Agents_habits.pdf
+:width: 100%
+:::
 
 ## Scaling Scientific Labor with Agentic Engineering
 
@@ -57,10 +61,6 @@ exploring and modifying the UNIONS-3500 B-mode paper).
 
 :::{iframe} https://cailmdaley.github.io/talks/2612_IAP_Tools_WG/
 :width: 100%
-:::
-
-:::{warning} TODO (organisers)
-A link to Guillaume Tcherniatinsky's seminar slides, if he is happy to share them.
 :::
 
 ## Also used

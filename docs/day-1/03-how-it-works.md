@@ -55,6 +55,12 @@ score for every possible next token. The program running it turns the scores int
 probabilities, **draws** one token at random, weighted by those probabilities, appends it,
 and calls the model again. A whole answer is this loop, one token at a time.
 
+
+```{figure} ../figures/after-lavaux-next-token.svg
+:label: fig-next-token
+:alt: Tokens go into the model, which scores every possible next token; one is drawn and appended
+One step of generation. The model only ever scores the next token; the randomness is in the draw, and the drawn token becomes part of the input for the next step. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026), after Guillaume Tcherniatinsky (AG IA seminar, IAP, 5 Oct 2026).
+```
 Two consequences:
 
 - The same prompt can give different answers, because of the random draw.
@@ -77,6 +83,12 @@ tokens **before** it. This is attention: each token asks a question (a *query*),
 earlier token offers an answer (a *key*) and a payload (a *value*), and the token mixes in
 the values of the earlier tokens that answer its question best. Tokens never look forward.
 
+
+```{figure} ../figures/after-lavaux-attention.svg
+:label: fig-attention
+:alt: A lower-triangular table of attention weights for the tokens Time, flies, fast
+Attention weights for three tokens (illustrative values). Each row is a token asking, each column a token answering; everything above the diagonal is masked. Appending a token adds a row and changes no earlier row, which is why the earlier keys and values can be kept. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026), after S. Raschka, *Build a Large Language Model (From Scratch)*.
+```
 That one-way rule has an important consequence. When a new token is appended, the
 computations for all earlier tokens are unchanged; only the new token needs new work, and
 it needs the keys and values of everything before it. So the program keeps those keys and
@@ -112,11 +124,23 @@ the model again. When a reply contains no tool call, the turn ends and control c
 to you. Three words from you ("fix the tests") can become dozens of tool calls and tens of
 thousands of tokens of file contents and command output.
 
+
+```{figure} ../figures/after-lavaux-agentic-loop.svg
+:label: fig-agentic-loop
+:alt: You, the coding agent, the model and the tools, connected in a loop
+The agentic loop. Follow the arrows from your prompt: the harness sends the whole context to the model, runs the tool calls it asks for, appends their output, and goes round again until the model replies without a tool call. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026), after Guillaume Tcherniatinsky (AG IA seminar, IAP, 5 Oct 2026).
+```
 Context behaves like a computer's **RAM**: a finite working space that every file read and
 every command output fills, with no way to free a piece of it in the middle of a session.
 When it is full, the harness **compacts**: it replaces the history with a summary. That
 summary is lossy; exact numbers, caveats and decisions are what it tends to drop.
 
+
+```{figure} ../figures/talk-context-compaction.svg
+:label: fig-context
+:alt: A session context filling with blocks, then compacted into a summary in a fresh context
+Context as working memory. Every message, reply, tool output and file read is appended; nothing can be freed mid-session. Compaction replaces the history with a summary: what is not in the summary, or written to a file, is gone. From Cail Daley's talk, IAP, Dec 2026.
+```
 :::{tip} Try it
 ```text
 Describe as concretely as you can what is in your context right now: the instructions from the program running you, the tools described to you, whether a project memory file was loaded, and roughly how many tokens our conversation has used. Say which parts you can see directly and which you are guessing.
@@ -154,6 +178,12 @@ the memory file mid-session) and everything after it is recomputed at full price
 longer than the cache lifetime and the next turn pays full price for the whole history
 once.
 
+
+```{figure} ../figures/after-lavaux-prefix-cache.svg
+:label: fig-prefix-cache
+:alt: Three requests drawn as segmented bars, showing which segments are read from the cache
+The cache matches a prefix. Turn 30 pays full price only for what is new; editing the memory file mid-session invalidates everything after it, so the whole conversation is processed again at full price. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026).
+```
 :::{tip} Try it
 ```text
 Using this conversation as the example, explain which part of my next message will probably be read from the provider's prompt cache and which part will be processed fresh. Then list five things I could do in this session that would make the next turn much more expensive, and why.
@@ -199,10 +229,3 @@ The mechanics explain the four facts from [Setting the stage](01-setting-the-sta
   with your rights. → [Setup](02-setup.md)
 - **You pay per token**, in money, energy and rate limits. Keep the cache warm; match the
   model to the task. → [Habits](../sources/habits.md)
-
-:::{warning} TODO (organisers)
-Our own figures for this chapter: tokenisation, the attention mask, the turn-by-turn cache
-diagram. The source decks have good ones, but we draw our own rather than reuse theirs.
-Decide how much of 3.2–3.3 to keep: the 6 October meeting agreed on "basic history and
-architecture in, advanced material out".
-:::
