@@ -8,8 +8,10 @@ momentum to known precision, it reproduces the planets' periods, its tests can f
 a skill re-runs all of that on demand. That is the point of the last three chapters: a
 verified base is what makes open-ended exploration safe. Now break the physics on purpose.
 
-This chapter is deliberately open. The two prompts below are examples; the real exercise
-is to invent your own extension, predict what it will do, and find out. It is also a
+This chapter is deliberately open, and you do it in groups of two or three, in about 45
+minutes. The two prompts below are examples; the real exercise is to invent your own
+extension, predict what it will do, and find out. Within a group, try different
+extensions and compare, or run the same one in different harnesses. It is also a
 rehearsal for the [hackathon](../day-2/hackathon.md), where you do the same on your own
 research.
 
@@ -77,17 +79,29 @@ Jupiter was unchanged. A good agent tells you when what you asked for is physica
 
 ## 8.3 Your own extension
 
-Some ideas, from easy to ambitious. Pick one, or invent your own.
+Pick one, or invent your own. The best extensions for a short session show their effect
+within a few hundred years of simulated time and come with a number you can check.
 
-- Add Pluto, or a population of a few hundred test particles in the asteroid belt, and look
-  for the Kirkwood gaps.
-- Add the leading general-relativistic correction and measure Mercury's perihelion
-  precession (about 43 arcseconds per century). How small a time step do you need to see it?
+**Fits in the session:**
+
 - Make the Sun lose mass, as it will on the red-giant branch, and watch the orbits widen.
-- Give the solar system a stellar companion on a wide orbit and look for Kozai-Lidov
-  oscillations in a planet's eccentricity.
-- Send the solar system through a passing molecular cloud, or through the Galactic tide.
-- Replace the fixed-step integrator with an adaptive one and compare cost and accuracy.
+  For slow mass loss, a·M stays constant: a check with a known answer.
+- Add Pluto and watch its 3:2 resonance with Neptune keep the two apart, even though
+  Pluto's orbit crosses Neptune's.
+- Replace the fixed-step integrator with an adaptive one and compare cost and accuracy,
+  with Mercury's orbit as the test.
+- Add the leading general-relativistic correction and measure Mercury's perihelion
+  precession (about 43 arcseconds per century). Use the Sun and Mercury alone, so that GR
+  is the only source of precession, and remember from [6.7](06-verification.md) what a
+  one-day step does to Mercury: how small a step do you need?
+
+**Takes longer** (the effects build up over millions of years, so save them for the
+hackathon or for home):
+
+- A few hundred test particles in the asteroid belt, and the Kirkwood gaps.
+- A stellar companion on a wide orbit, and Kozai–Lidov oscillations in a planet's
+  eccentricity.
+- The Galactic tide, or a passing molecular cloud.
 
 :::{tip} Try it
 ```text
@@ -95,10 +109,4 @@ I want to add [your idea] to the simulation. Before writing any code: explain th
 ```
 **Look at:** the proposed test. Is it independent of the implementation? Would it fail if
 the new force had the wrong sign? If not, ask for a better one before saying go.
-:::
-
-:::{warning} TODO (organisers)
-How long this chapter runs, and whether it is done in groups. The organiser who proposed
-the solar system thread used it for a bachelor thesis; their experience of which
-extensions work well in a short session would sharpen 8.3.
 :::

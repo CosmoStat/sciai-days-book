@@ -43,6 +43,12 @@ wrong. `pytest`, the standard Python tool, finds every function whose name start
 `test_` and runs it. Once tests exist, the agent can run them after every change and see
 its own mistakes, without you in the loop.
 
+```{figure} ../figures/after-lavaux-tests-loop.svg
+:label: fig-tests-loop
+:alt: Three steps: write the test first, the agent implements, read the output, with a loop back from failure
+Tests close the loop. Written first, a test says what done means; the agent runs it after every edit, and a failure sends it back to work without you having to notice. Redrawn after Guilhem Lavaux, *Working well with coding agents* (GDR CoPhy Tools, IAP, 1 Dec 2026).
+```
+
 For a physics code, good tests check things you know independently of the code:
 conservation laws, analytic limits, known values with a stated tolerance.
 
@@ -190,6 +196,12 @@ a known answer before it touches the real data. Taken further, you can run many 
 simulated problems of increasing difficulty and map the region where they reliably get the
 right answer: where they can be trusted, and where human attention belongs.
 
+```{figure} ../figures/talk-agentic-unit-tests.svg
+:label: fig-agentic-unit-tests
+:alt: Above, recovered data points against a known truth curve; below, a grid of test cases, filled where agents recovered the truth and open where they failed
+Agentic unit tests. Each point of the grid is one simulated problem with a hidden known answer (above): harder systematics to the right, a less explicit prompt upward. Filled dots are runs where the agent recovered the truth; the dashed line bounds the region where it can be trusted. The map is schematic. Joint work with Calum Murray; from Cail Daley's talk, IAP, Dec 2026.
+```
+
 ## 6.7 Review in a fresh context
 
 The session that wrote the code shares its own blind spots. A fresh session, with no
@@ -261,8 +273,6 @@ can reproduce licensed code; check your journal's AI policy.
 
 The rule underneath: **if you cannot verify it, do not delegate it.**
 
-:::{warning} TODO (organisers)
-Decide whether 6.6–6.7 stay on Day 1 or move to Day 2. Add a short exercise on
-participants' own code ("ask the agent to write the first three tests for one function of
-yours"), probably for the hackathon.
-:::
+Everything in this chapter was practised on a toy. The
+[hackathon](#own-code-tests) opens with the same exercise on your own code: three tests
+for one function you depend on, then a deliberate break to see whether they notice.

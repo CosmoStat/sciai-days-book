@@ -127,6 +127,12 @@ decision log, a short page per finding. Plain Markdown files in a folder, search
 `grep`, are enough. Cail's research notes, a few thousand such files shared across
 projects, let a fresh session pick up a fix found months earlier in a different analysis.
 
+```{figure} ../figures/talk-notes-wiki.svg
+:label: fig-notes-wiki
+:alt: Two folders of markdown notes from two projects, with a note in one project linking to a note in the other
+Notes that outlive the session. A blinding scheme worked out in one project (left) is found and reused by a session in another (right) from one plain sentence of prompt, because the first was written down as a short, linked Markdown file. From Cail Daley's talk, IAP, Dec 2026.
+```
+
 :::{tip} Try it
 ```text
 We are about to end this session. Write HANDOFF.md: what this project does, what state it is in, what was decided and why, and what the obvious next step is. Keep it under 30 lines. Then commit everything.
@@ -163,7 +169,11 @@ I want to change the integrator's time step and add the dwarf planet Pluto. Shou
 **Look at:** whether its advice matches the habits above; then use your own judgment.
 :::
 
-:::{warning} TODO (organisers)
-Our own figure of the context filling over a session and being compacted. A pick-up point
-for latecomers: a repository tag with the end state of this chapter.
+:::{note} Picking up here
+If you joined late or your project went astray, ask your agent to rebuild it from the
+prompt in 5.1, or start from
+[`reference/solar-system`](https://github.com/CosmoStat/sciai-days-book/tree/main/reference/solar-system)
+on GitHub: the project as it stands at the end of Day 1, with its `AGENTS.md` and
+`HANDOFF.md`. It is ahead of this point (it already has the tests of chapter 6 and the
+new physics of chapter 8), which does no harm: the prompts that follow still work on it.
 :::
