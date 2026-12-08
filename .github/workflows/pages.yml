@@ -34,6 +34,8 @@ jobs:
           node-version: 22
       - run: npm install -g mystmd@1.15.0
       - run: myst build --html
+      # the PDF embedded on the Source talks page is served at a fixed address
+      - run: mkdir -p _build/html/files && cp files/Agents_habits.pdf _build/html/files/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: docs/_build/html

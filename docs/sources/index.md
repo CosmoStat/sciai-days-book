@@ -24,7 +24,7 @@ services (Albert API, OpenCode with free models, OpenRouter, ollama).
 - Tutorials: [s.guilhem-lavaux.eu/cophy-tools-tuto-2026](https://s.guilhem-lavaux.eu/cophy-tools-tuto-2026)
 - Workshop programme: [indico.aquila-consortium.org/event/2](https://indico.aquila-consortium.org/event/2/)
 
-:::{iframe} ../files/Agents_habits.pdf
+:::{iframe} https://cosmostat.github.io/sciai-days-book/files/Agents_habits.pdf
 :width: 100%
 :::
 
