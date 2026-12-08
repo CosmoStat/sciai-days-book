@@ -2,17 +2,21 @@
 title: Panel
 ---
 
-Tuesday, 10:45–12:15, after coffee.
+:::{warning} TODO (organisers)
+Speakers, moderator, length (1 to 1.5 hours), room, and whether it is open to the whole
+lab and streamed are not yet settled. **Proposed:** 10:45–12:15 after the morning coffee,
+in Cassini, with four or five panelists and the format below.
+:::
 
 **Frontier research in astrophysics: cost, criticism, and what comes next.**
 
-Yesterday you used these tools; this morning we argue about them. The panel brings
+Yesterday you used these tools; today we argue about them. The panel brings
 together four or five people who see them differently, including at least one sceptic who
 argues from their own use of the tools rather than from a distance. The aim is not a
 verdict but the strongest version of each position, from someone who holds it, put to the
 test by the others and by the room.
 
-## How it runs
+## Proposed format
 
 - **Where each panelist stands (about 30 minutes).** The chair opens, then each panelist
   takes five minutes or so to say where they stand and why: what these tools have done to
@@ -43,6 +47,6 @@ Write down one question you want the panel to answer, and one claim from Day 1 t
 are not convinced by. Bring both, and ask at least one of them.
 :::
 
-The conversation does not have to end at 12:15. Lunch is for carrying it on, and the
+The conversation does not have to end with the panel. Lunch is for carrying it on, and the
 claim you were not convinced by is a good thing to test in the afternoon's
 [hackathon](hackathon.md).

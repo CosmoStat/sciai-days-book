@@ -276,3 +276,8 @@ The rule underneath: **if you cannot verify it, do not delegate it.**
 Everything in this chapter was practised on a toy. The
 [hackathon](#own-code-tests) opens with the same exercise on your own code: three tests
 for one function you depend on, then a deliberate break to see whether they notice.
+
+:::{warning} TODO (organisers)
+Decide whether 6.6–6.7 stay on Day 1 or move to Day 2. The exercise on participants' own
+code is drafted as the opening of the [hackathon](#own-code-tests).
+:::

@@ -2,11 +2,16 @@
 title: Learning with AI
 ---
 
-Tuesday, 9:15–10:15. A one-hour session by **Michelle Awad** (CentraleSupélec) on
-learning, friction, and how to keep the struggle that learning needs when the tool takes
-it away.
+:::{warning} TODO (organisers)
+Speaker, length and content are not yet confirmed. **Proposed:** Michelle Awad
+(CentraleSupélec), one hour, opening Day 2 at 9:15. The text below is a draft of what the
+session takes up.
+:::
 
-## Why this session opens Day 2
+A session on learning, friction, and how to keep the struggle that learning needs when the
+tool takes it away.
+
+## Why this session
 
 Yesterday was about removing friction. An agent wrote the integrator, the tests, the
 report; you read, steered and checked. That is the point of the tool, and for work you

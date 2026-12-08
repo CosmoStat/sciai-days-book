@@ -14,9 +14,14 @@ three decks are under [Source talks](../sources/index.md).
 :::
 
 This chapter is a conversation more than a lecture: it finds out what the room already
-thinks and has tried, and sets up the rest of the day. It runs for 45 minutes. Each
-discussion starts at your table, then comes back to the whole room, so that what one table
-found is heard by all of them.
+thinks and has tried, and sets up the rest of the day.
+
+:::{warning} TODO (organisers)
+Who leads this chapter, how long it runs, and whether the discussion happens at tables or
+as a whole room. **Proposed:** 45 minutes; each discussion starts at the tables, then comes
+back to the whole room, so that what one table found is heard by all of them. The figures
+in 1.3 date from late 2026: re-check them the week before.
+:::
 
 ## 1.1 What you have tried
 
@@ -118,6 +123,13 @@ model in a coding agent reliably does the kind of work you do today: it builds, 
 tests a small scientific code from a plain-language description in minutes, and reports
 what it did. Whether what it reports is true is the subject of
 [Verification](06-verification.md).
+
+:::{warning} TODO (organisers)
+Re-check the frontier snapshot above the week of the workshop. If participants without a
+subscription end up on an open model rather than the proposed Anthropic key (see
+[Setup](02-setup.md)), add a sentence on what that model can and cannot do compared with
+the frontier.
+:::
 
 :::{tip} Try it (discussion)
 Predict before you look anything up: if the four-month doubling continued, how long a

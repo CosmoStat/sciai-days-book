@@ -94,15 +94,30 @@ not to downloads.
 3. **Install one coding agent**, following [Setup](#setup-install). If you have
    a subscription to Claude, ChatGPT or GitHub Copilot, install the matching tool (Claude
    Code, Codex or the Copilot CLI) and log in once. If you have none, install Pi or Claude
-   Code: on the day, the organisers give you an Anthropic API key that the workshop pays
-   for, and [Setup](#setup-access) shows how to use it.
+   Code; [Setup](#setup-access) says how you get access on the day.
 4. **Install the Lightcone tools** for [chapter 9](day-1/09-lightcone.md): `git`, `jq`,
    [`uv`](https://docs.astral.sh/uv/) 0.7 or later, and then
    `uv tool install lightcone-cli==0.5.1`. Section 9.2 of that chapter gives the commands.
 
-## Timetable
+:::{warning} TODO (organisers)
+- The pre-workshop email: what to install in advance, how participants without a
+  subscription get access (API credits through Pi or similar; models and budget not yet
+  settled), and a link to [Setup](day-1/02-setup.md). The list above is drafted for it.
+  **Proposed:** an Anthropic API key handed out on the day and paid for by the workshop,
+  used in Pi or Claude Code (see [Setup](#setup-access)).
+- This is a first draft that deliberately puts everything in; trim before 20 February.
+:::
 
-Everything happens in the **Cassini room**.
+## Proposed timetable
+
+:::{warning} TODO (organisers)
+Timetable for both days (Cassini is booked 9:00–20:00), coffee and lunch, and where the
+panel happens. **Proposed:** the tables below: 9:00 start, coffee mid-morning and
+mid-afternoon, lunch 12:30–14:00, end around 18:00; Day 1 in chapter order with chapter 4
+in pairs and chapter 8 in groups of two or three; Day 2 as learning with AI, then the
+panel, then the hackathon closing with a show-and-tell; everything, panel included, in
+Cassini.
+:::
 
 **Day 1 · Monday 22 February**
 

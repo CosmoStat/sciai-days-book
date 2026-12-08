@@ -8,12 +8,19 @@ momentum to known precision, it reproduces the planets' periods, its tests can f
 a skill re-runs all of that on demand. That is the point of the last three chapters: a
 verified base is what makes open-ended exploration safe. Now break the physics on purpose.
 
-This chapter is deliberately open, and you do it in groups of two or three, in about 45
-minutes. The two prompts below are examples; the real exercise is to invent your own
-extension, predict what it will do, and find out. Within a group, try different
-extensions and compare, or run the same one in different harnesses. It is also a
+This chapter is deliberately open. The two prompts below are examples; the real exercise
+is to invent your own extension, predict what it will do, and find out. In a group, try
+different extensions and compare, or run the same one in different harnesses. It is also a
 rehearsal for the [hackathon](../day-2/hackathon.md), where you do the same on your own
 research.
+
+:::{warning} TODO (organisers)
+How long this chapter runs, and whether it is done in groups. **Proposed:** about 45
+minutes, in groups of two or three. The organiser who proposed the solar system thread
+used it for a bachelor thesis; their experience of which extensions work well in a short
+session would check the split in 8.3 between what fits in the session and what takes
+longer.
+:::
 
 Before each extension: **commit**, and **predict** in a sentence what you expect to see.
 After it: **run the checks**. New physics should change the orbits, not break the

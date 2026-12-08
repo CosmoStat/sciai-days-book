@@ -3,10 +3,18 @@ title: Hackathon
 ---
 
 The afternoon of Day 2 is yours. You bring a project from your own research, work in a
-group of people with related interests, and apply what you did on Day 1 to it. Think about
-what you would bring while you work through the solar system on Day 1.
+group of people with related interests, and apply what you did on Day 1 to it. Groups are
+formed by interest; the topics are announced at the start of Day 1, so you can think about
+yours while you work through the solar system.
 
-## How it runs
+:::{warning} TODO (organisers)
+How groups are formed (the 8 December plan: by interest, announced at the start of
+Day 1), group size, how much time, whether groups report back at the end, and whether
+there are small prizes. **Proposed:** the format below, with groups forming before lunch,
+the whole afternoon to work, and a show-and-tell to close the day; prizes still open.
+:::
+
+## Proposed format
 
 - **12:15–12:30, groups form.** Everyone says in a sentence what they would like to work
   on; groups form around shared interests: a kind of data, a method, a pipeline you all

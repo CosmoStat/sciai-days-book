@@ -177,3 +177,7 @@ on GitHub: the project as it stands at the end of Day 1, with its `AGENTS.md` an
 `HANDOFF.md`. It is ahead of this point (it already has the tests of chapter 6 and the
 new physics of chapter 8), which does no harm: the prompts that follow still work on it.
 :::
+
+:::{warning} TODO (organisers)
+A figure of the context filling over a session and being compacted.
+:::

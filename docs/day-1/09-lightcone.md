@@ -11,6 +11,14 @@ supernovae* and *UNIONS-3500 B-modes*. The supernova tutorial follows the one in
 [ASTRA documentation](https://astra-spec.org/).
 :::
 
+:::{warning} TODO (organisers)
+Cail leads this session; its length, place in the day and format are still to be agreed.
+**Proposed:** the last session of Day 1, about 45 minutes, hands-on: the supernova
+tutorial from an empty folder (9.3–9.6), then the UNIONS-3500 B-mode paper as a finished
+example (9.7), pinned to `lightcone-cli` 0.5.1, with the kit in 9.8 as the offline
+fallback.
+:::
+
 You end the day with more results than you started with. After
 [chapter 8](08-new-physics.md) your folder holds a solar system with and without a halo,
 with and without a passing black hole, at more than one time step, and the figures from
@@ -25,7 +33,7 @@ back to the choices that made them.
 Left: agents make iteration fast, and fast iteration without records scatters files whose origins nobody remembers. Right: what Lightcone binds together for every result: its inputs with their hashes, the scientific decisions, and the recipe and code commit that made it. From Cail Daley's talk, IAP, Dec 2026.
 ```
 
-This last session, 45 minutes and hands-on, is about binding every result to what
+This session is hands-on, and about binding every result to what
 produced it: its **inputs**, the scientific **decisions** behind it, and the **recipe**
 that turned one into the other. You do it on a real measurement, from an empty folder:
 dark energy from 580 supernovae, checked against the published value. Then you look at a
@@ -56,8 +64,9 @@ beside someone else's".
 
 ## 9.2 Install (before the session)
 
-Install this during a break earlier in the day, not at 17:15: `lightcone-cli` brings
-about a hundred Python packages with it, and the lab network can be slow. You need
+Install this before the workshop or during a break, not at the start of the session:
+`lightcone-cli` brings about a hundred Python packages with it, and the lab network can be
+slow. You need
 [`uv`](https://docs.astral.sh/uv/) (0.7 or later), `git`, and `jq` (the plugin's hooks use
 it: `brew install jq` on a Mac, `apt install jq` on Debian or Ubuntu).
 

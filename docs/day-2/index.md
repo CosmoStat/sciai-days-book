@@ -3,7 +3,7 @@ title: Day 2 · The reflective day
 short_title: Overview
 ---
 
-Tuesday 23 February 2027, Cassini room.
+Tuesday 23 February 2027.
 
 Day 1 was about doing. Day 2 steps back: what does working this way do to how we learn
 and think, what does the field make of it, and what happens when you point it at your own
@@ -13,7 +13,7 @@ research?
 
 :::{card} Learning with AI
 :link: learning-with-ai.md
-Michelle Awad (CentraleSupélec) on learning, and on not losing the skills you want to keep.
+A talk on learning, and on not losing the skills you want to keep.
 :::
 
 :::{card} Panel
@@ -28,7 +28,12 @@ Your own research, in groups by interest.
 
 ::::
 
-## Timetable
+## Proposed timetable
+
+:::{warning} TODO (organisers)
+The Day 2 timetable and the order of the three sessions. **Proposed:** the table below:
+learning with AI, then the panel, then the hackathon, closing with a show-and-tell.
+:::
 
 | Time | Session |
 |---|---|

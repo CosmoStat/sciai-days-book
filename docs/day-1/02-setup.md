@@ -9,9 +9,14 @@ lecture *Working well with coding agents* (GDR CoPhy Tools, 1 December 2026; che
 him in late November 2026). The permissions advice in 2.5 adapts his "habit 7".
 :::
 
-The goal of these forty minutes: everyone has a coding agent running in a folder on their own
+The goal of this session: everyone has a coding agent running in a folder on their own
 laptop, and the Earth is going round the Sun. Organisers walk around; if you get stuck,
 put a hand up or ask your neighbour.
+
+:::{warning} TODO (organisers)
+Re-run every install command on this page on clean macOS, Linux and Windows machines the
+week before the workshop: tools change their install instructions often.
+:::
 
 (setup-access)=
 ## 2.1 Pick your path
@@ -26,13 +31,25 @@ useful.
 | A Claude subscription (Pro, Max, Team) | Claude Code |
 | A ChatGPT subscription (Plus, Pro, Team) | Codex |
 | GitHub Copilot | The Copilot CLI |
-| Nothing | The workshop's Anthropic API key, in Pi or Claude Code |
+| Nothing | An API key from the workshop (proposed: Anthropic), in Pi or Claude Code |
 | Curiosity about free models (toy code only) | OpenCode with a free model |
 
-**If you have no subscription**, the organisers give you an Anthropic API key on the day;
-the workshop has API credit for it. An API key is a secret string that lets a program call
-the model directly and bills the workshop's account per token. Pi and Claude Code both
-accept one. Put it in your terminal's environment before you start the harness:
+:::{warning} TODO (organisers): access for participants without a subscription
+The plan is API credits for an open model, used through Pi. Which provider, which model,
+how keys are handed out, and the budget per person are not settled (estimates on
+6 October ranged from 5–10 € to about 25 € per person, depending on the model). Also
+open: whether Albert API, the French State's free inference service for public servants
+who can log in with ProConnect, accepts CEA staff.
+
+**Proposed:** an Anthropic API key handed out on the day and paid for by the workshop,
+used in Pi or Claude Code, with Claude Sonnet 5.5 as the default model and Opus 5.5 for
+harder reasoning. The instructions below are written for that case.
+:::
+
+**With an API key from the workshop** (as proposed above): an API key is a secret string
+that lets a program call the model directly and bills the workshop's account per token. Pi
+and Claude Code both accept an Anthropic key. Put it in your terminal's environment before
+you start the harness:
 
 ```bash
 export ANTHROPIC_API_KEY=...   # paste the key you were given
@@ -42,14 +59,21 @@ On Windows PowerShell the same line is `$env:ANTHROPIC_API_KEY = "..."`. The var
 lasts as long as that terminal window; open a new window and you need to set it again.
 Treat the key like a password: do not commit it to git or paste it into a prompt.
 
-With the key, use **Claude Sonnet 5.5** (`claude-sonnet-5-5`) for the day's work: it is
-fast, strong at coding, and half the price of Opus. Switch to **Claude Opus 5.5**
+With the key, the proposed model is **Claude Sonnet 5.5** (`claude-sonnet-5-5`) for the
+day's work: it is fast, strong at coding, and half the price of Opus. Switch to **Claude Opus 5.5**
 (`claude-opus-5-5`) when a problem needs harder reasoning, for example a review in
 [Verification](06-verification.md). The install tabs below show how to choose each.
 
 Everyone, whatever the path: Python 3.11 or later with `numpy`, `matplotlib`, `astropy`,
 `pytest` and `hypothesis` should already be installed, and so should the Lightcone tools
 for [chapter 9](09-lightcone.md) (see [Before you arrive](#before-you-arrive)).
+
+:::{warning} TODO (organisers): install packages in advance
+While this book was written, downloads from the Python package index ran at about 40 kB/s
+on the lab network, and installing astropy took several minutes. [Before you
+arrive](#before-you-arrive) asks participants to install the packages in advance;
+still open: a local mirror for those who did not.
+:::
 
 :::{danger} Free tiers and your data
 Some free tiers log prompts or use them for training. On a free model, work only on toy

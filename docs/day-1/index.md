@@ -3,15 +3,26 @@ title: Day 1 · The pragmatic day
 short_title: Overview
 ---
 
-Monday 22 February 2027, Cassini room.
+Monday 22 February 2027.
 
 Day 1 runs in short sprints. Each chapter is cut into blocks; each block is a few minutes
 of explanation followed by a **Try it** prompt that everyone runs on their own machine.
 Sit with whoever you like and compare as you go: mixing harnesses at one table is a
-feature, because you see what different tools do with the same prompt. Chapter 4 is done
-in pairs, and chapter 8 in groups of two or three.
+feature, because you see what different tools do with the same prompt.
 
-## Timetable
+:::{warning} TODO (organisers)
+- Timings for each chapter, and where coffee and lunch fall. **Proposed:** the table
+  below.
+- Whether chapter 4 is done in groups (one mini agent per table) or individually.
+  **Proposed:** in pairs. Likewise chapter 8: **proposed** in groups of two or three.
+- The order of chapters 7–9 (the 8 December outline put Lightcone seventh; the solar
+  system thread adds the skills and new-physics chapters). **Proposed:** the order of the
+  sidebar, with Lightcone last.
+- A starter repository with the end state of each chapter, so that nobody is stuck. The
+  reference project below holds the end of Day 1 only; per-chapter tags are still open.
+:::
+
+## Proposed timetable
 
 | Time | Session |
 |---|---|
