@@ -1,0 +1,40 @@
+version: 1
+project:
+  title: DAp SciAI Days
+  subtitle: From Scratch to Research Tools
+  description: A beginner-friendly workshop on AI coding agents for astrophysicists, 22–23 February 2027, CEA Paris-Saclay.
+  github: https://github.com/CosmoStat/sciai-days-book
+  edit_url: https://github.com/CosmoStat/sciai-days-book/edit/main/docs
+  toc:
+    - file: index.md
+    - title: Day 1 · Pragmatic
+      children:
+        - file: day-1/index.md
+        - file: day-1/01-setting-the-stage.md
+        - file: day-1/02-setup.md
+        - file: day-1/03-how-it-works.md
+        - file: day-1/04-minimal-harness.md
+        - file: day-1/05-context.md
+        - file: day-1/06-verification.md
+        - file: day-1/07-extending.md
+        - file: day-1/08-new-physics.md
+        - file: day-1/09-lightcone.md
+    - title: Day 2 · Reflective
+      children:
+        - file: day-2/index.md
+        - file: day-2/learning-with-ai.md
+        - file: day-2/panel.md
+        - file: day-2/hackathon.md
+    - title: Source talks
+      children:
+        - file: sources/index.md
+        - file: sources/habits.md
+        - file: sources/working-at-scale.md
+        - file: sources/glossary.md
+        - file: sources/acknowledgements.md
+site:
+  template: book-theme
+  options:
+    style: ./style.css
+    logo_text: SciAI Days
+    folders: true

@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap");
+
+/* Prose in a book serif; interface and headings in a clean sans. */
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+.article p:not(nav *),
+.article li:not(nav *),
+.article dd,
+.article figcaption {
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 1.075rem;
+  line-height: 1.7;
+}
+.article h1,
+.article h2,
+.article h3 {
+  font-family: "Inter", system-ui, sans-serif;
+  letter-spacing: -0.015em;
+}
+.article h2 {
+  margin-top: 2.6rem;
+}
+code,
+pre {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Prompts wrap instead of scrolling, and the copy button is always visible. */
+.myst-code pre,
+.myst-code code {
+  white-space: pre-wrap !important;
+  word-break: break-word;
+}
+.myst-code-copy-icon {
+  opacity: 0.75 !important;
+}
+
+/* Admonitions: flat and quiet, so the prompts stand out. */
+.myst-admonition {
+  box-shadow: none !important;
+  border-radius: 6px;
+}
+.myst-admonition .myst-code {
+  box-shadow: none;
+}
+.myst-admonition-tip .myst-code {
+  background: #ffffff;
+  border: 1px solid #cfe6d7;
+  border-radius: 6px;
+}
+html.dark .myst-admonition-tip .myst-code {
+  background: #0f1720;
+  border-color: #24533b;
+}
+.myst-admonition-tip .myst-code code {
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+/* "Try it" boxes: the heart of each block. */
+.article .myst-admonition-tip p,
+.article .myst-admonition-tip li {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.97rem;
+}
+
+/* Credit boxes: on every chapter, but small. */
+.article .myst-admonition-seealso p {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  opacity: 0.8;
+}
+
+figure {
+  margin: 2rem 0;
+}
+figure img {
+  border-radius: 4px;
+}
+
+/* Room for the copy button. */
+.myst-code pre {
+  padding-right: 2.75rem !important;
+}
