@@ -98,18 +98,18 @@ text.mono{font-family:Menlo,Consolas,'DejaVu Sans Mono',monospace}
 <path d="M 350 150 V 288" class="fill-none stroke-accent pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-accent)"/>
 <text x="330" y="228" font-size="30" text-anchor="end" class="fill-accent" >prompt</text>
 <path d="M 470 290 V 152" class="fill-none stroke-teal pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-teal)"/>
-<text x="490" y="212" font-size="28" text-anchor="start" class="fill-teal" >answer, when the model</text>
-<text x="490" y="246" font-size="28" text-anchor="start" class="fill-teal" >asks for no more tools</text>
+<text x="490" y="212" font-size="32" text-anchor="start" class="fill-teal" >answer, when the model</text>
+<text x="490" y="246" font-size="32" text-anchor="start" class="fill-teal" >asks for no more tools</text>
 <path d="M 350 442 V 578" class="fill-none stroke-teal pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-teal)"/>
-<text x="330" y="502" font-size="28" text-anchor="end" class="fill-teal" >the whole context,</text>
-<text x="330" y="536" font-size="28" text-anchor="end" class="fill-teal" >every turn</text>
+<text x="330" y="502" font-size="32" text-anchor="end" class="fill-teal" >the whole context,</text>
+<text x="330" y="536" font-size="32" text-anchor="end" class="fill-teal" >every turn</text>
 <path d="M 470 580 V 444" class="fill-none stroke-cobalt pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-cobalt)"/>
-<text x="490" y="520" font-size="28" text-anchor="start" class="fill-cobalt" >text, or tool calls</text>
+<text x="490" y="520" font-size="32" text-anchor="start" class="fill-cobalt" >text, or tool calls</text>
 <path d="M 632 335 H 1048" class="fill-none stroke-ochre pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-ochre)"/>
-<text x="840" y="318" font-size="28" text-anchor="middle" class="fill-ochre" >runs the tool call</text>
+<text x="840" y="318" font-size="32" text-anchor="middle" class="fill-ochre" >runs the tool call</text>
 <path d="M 1048 400 H 632" class="fill-none stroke-ochre pencil" stroke-width="2.6" stroke-linecap="round" marker-end="url(#arr-ochre)"/>
-<text x="840" y="440" font-size="28" text-anchor="middle" class="fill-ochre" >appends its output to the context</text>
-<text x="1260" y="560" font-size="30" text-anchor="middle" class="fill-muted" >Three words from you can become</text>
-<text x="1260" y="600" font-size="30" text-anchor="middle" class="fill-muted" >dozens of tool calls and</text>
-<text x="1260" y="640" font-size="30" text-anchor="middle" class="fill-muted" >tens of thousands of tokens.</text>
+<text x="840" y="440" font-size="32" text-anchor="middle" class="fill-ochre" >appends the output</text>
+<text x="1220" y="560" font-size="32" text-anchor="middle" class="fill-muted" >Three words from you can become</text>
+<text x="1220" y="600" font-size="32" text-anchor="middle" class="fill-muted" >dozens of tool calls and</text>
+<text x="1220" y="640" font-size="32" text-anchor="middle" class="fill-muted" >tens of thousands of tokens.</text>
 </svg>
