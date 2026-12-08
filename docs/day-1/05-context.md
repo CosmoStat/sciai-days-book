@@ -59,7 +59,7 @@ Rough numbers to calibrate your sense of scale:
 As it fills, three things happen. Every turn costs more, because the whole context is
 resent. The model's attention is spread over more material, so instructions from early
 on carry less weight. And eventually the harness **compacts**: it summarises the history to
-make room, and the summary drops details, often the numbers and caveats you cared about.
+make room, and the summary drops details, often the numbers and caveats you cared about ([](#fig-context) in chapter 3).
 
 :::{tip} Try it
 ```text
@@ -154,7 +154,7 @@ The handoff (25 lines) recorded the state with numbers, the decisions with their
 
 ## 5.6 Keep the cache warm
 
-From [chapter 3](03-how-it-works.md): the cache matches an exact prefix. Within a session:
+From [chapter 3](03-how-it-works.md): the cache matches an exact prefix ([](#fig-prefix-cache)). Within a session:
 
 - choose the model and tools at the start, and keep them;
 - do not edit the memory file mid-session (edit it, then start a fresh session);
@@ -176,8 +176,4 @@ prompt in 5.1, or start from
 on GitHub: the project as it stands at the end of Day 1, with its `AGENTS.md` and
 `HANDOFF.md`. It is ahead of this point (it already has the tests of chapter 6 and the
 new physics of chapter 8), which does no harm: the prompts that follow still work on it.
-:::
-
-:::{warning} TODO (organisers)
-A figure of the context filling over a session and being compacted.
 :::
