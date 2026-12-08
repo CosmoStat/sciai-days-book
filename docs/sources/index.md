@@ -63,6 +63,10 @@ exploring and modifying the UNIONS-3500 B-mode paper).
 :width: 100%
 :::
 
+:::{warning} TODO (organisers)
+A link to Guillaume Tcherniatinsky's seminar slides, if he is happy to share them.
+:::
+
 ## Also used
 
 - *Agent Loops: Software Engineering in 2026*, CosmoStat tutorial by Cail Daley, François

@@ -229,3 +229,9 @@ The mechanics explain the four facts from [Setting the stage](01-setting-the-sta
   with your rights. → [Setup](02-setup.md)
 - **You pay per token**, in money, energy and rate limits. Keep the cache warm; match the
   model to the task. → [Habits](../sources/habits.md)
+
+:::{warning} TODO (organisers)
+Decide how much of 3.2–3.3 to keep: the 6 October meeting agreed on "basic history and
+architecture in, advanced material out". The figures for tokens, attention and the
+turn-by-turn cache are in.
+:::

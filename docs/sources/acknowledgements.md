@@ -21,13 +21,20 @@ agentic unit tests developed with him.
 **François Lanusse** and **Calum Murray**, co-authors with Cail Daley of the CosmoStat
 *Agent Loops* tutorial.
 
+**Jennifer**, a former organiser, whose Day 1 notebooks for an earlier version of this
+workshop may be reused with acknowledgement.
+
 The GDR CoPhy Tools organisers (Guilhem Lavaux, Simon Prunet, Yann Rasera) for the workshop
 where the source talks were given.
-
-The Département d'Astrophysique (DAp) of CEA Paris-Saclay, which hosts the workshop.
 
 The solar-system figures come from runs of the project made while writing this book. The
 drawings come from Cail Daley's two talks, and the diagrams of chapters 3, 6 and 7 are
 redrawn after Guilhem Lavaux's lecture (and, where his slides say so, after Guillaume
 Tcherniatinsky); each caption says which. The capability trend in chapter 1 plots METR's
 published Time Horizons results.
+
+:::{warning} TODO (organisers)
+Jennifer's full name and whether her material is used at all; the funders and the DAp
+support to thank (proposed: the Département d'Astrophysique of CEA Paris-Saclay, which
+hosts the workshop); the solar-system organiser's bachelor-thesis credit, if they want it.
+:::
